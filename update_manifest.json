@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 4,
- "version_name": "0.3.0",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.3.0/qahwa-0.3.0.apk",
- "sha256": "cf5eef0fcb6e8cfad63f1e4258a7fe0589dc4c0c0403bdac5714b9ae01c3fc50",
+ "version_code": 5,
+ "version_name": "0.3.1",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.3.1/qahwa-0.3.1.apk",
+ "sha256": "c10ecea500597021e56d2e8f2860be1a58bffa7a530d385ca2e258059afef87f",
  "size": 70035749,
- "notes_ar": "الإصدار ٠٫٣٫٠: كاونترات عرض بالنوع (كل نوع أكل على كاونتره) + توسيع القهوة (مساحتين جديدتين) + ٣ أرضيات + تخزين الأثاث + مؤشرات جمال وراحة وسعة بتأثر على اللعب.",
- "notes_en": "v0.3.0: category display counters, cafe expansions, three floors, furniture storage, and beauty/comfort/capacity ratings that affect gameplay."
+ "notes_ar": "الإصدار ٠٫٣٫١: إصلاح نقط الحروف العربية — «المطبخ» بقت تظهر صح بدل «المطيح» (وزن خط أوضح)، سطر «الزيادة» في لوحة التوسعة بيوريك هتكسب كام بلاطة، وفحص آلي جديد بيتأكد إن نقط الحروف مش بتختفي في أي حجم.",
+ "notes_en": "v0.3.1: fixed missing Arabic letter dots (clearer font weight), the expansion panel now shows the tiles you gain, and a new automated test guards letter dots at every UI size."
 }
