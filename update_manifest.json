@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 2,
- "version_name": "0.2.0",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.2.0/qahwa-0.2.0.apk",
- "sha256": "455feb34c993b5d0c7c531da675a0ee1027cb0c7f64447de12164dca02becad5",
- "size": 69793286,
- "notes_ar": "الإصدار ٠٫٢٫٠: ٣١ وصفة مصرية بأيقوناتها، ٤ محطات جديدة (فرن، قلاية، شواية، عصارة)، تطوير المعدات ٣ مستويات، صلاحية الأكل الجاهز، ٥ وظائف للعمال بيمشوا ويخدموا فعلًا، وقاعدة أسعار موحدة للمنيو.",
- "notes_en": "v0.2.0: 31 Egyptian recipes, 4 new stations, 3-level equipment upgrades, cooked-food freshness, 5 staff jobs that really walk and serve, and one consistent pricing rule."
+ "version_code": 3,
+ "version_name": "0.2.1",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.2.1/qahwa-0.2.1.apk",
+ "sha256": "7e5a044e7e884271b334bf7096cd09f7d11277072e7558f78a95df401c72aee4",
+ "size": 70010375,
+ "notes_ar": "الإصدار ٠٫٢٫١: إصلاح جلوس الزباين على الكراسي، رسومات جديدة للأشخاص (١٠ نماذج مصرية)، وشكل طبق أو كوباية لكل وصفة من ال٣١ بتظهر على الترابيزة وقت الأكل.",
+ "notes_en": "v0.2.1: fixed customer seating, brand new character art (10 Egyptian archetypes), and a visible dish or drink for all 31 recipes while eating."
 }
