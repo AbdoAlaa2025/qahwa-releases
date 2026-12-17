@@ -1,0 +1,10 @@
+{
+ "app": "com.aladdinadv.qahwetmasryeen",
+ "version_code": 1,
+ "version_name": "0.1.0",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.1.0/qahwa-0.1.0.apk",
+ "sha256": "ff3a20ade4584d534fa044049bc46109dc63732d915cabad1fa0a274963dc79f",
+ "size": 69533839,
+ "notes_ar": "أول إصدار من قهوة المصريين: قهوة إيزومترك، طبخ حقيقي بطوابير ومؤقتات، زباين بحالات وصبر، اقتصاد ومهام ومستويات، حفظ تلقائي، وواجهة عربية بالعرض بأرقام ٠١٢٣. اللعبة شغالة أوفلاين بالكامل.",
+ "notes_en": "First release: isometric cafe, real cooking queues, customer state machine, economy, missions, autosave, Arabic landscape UI. Fully offline."
+}
