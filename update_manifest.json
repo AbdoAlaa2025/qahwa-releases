@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 17,
- "version_name": "0.5.0",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.5.0/qahwa-0.5.0.apk",
- "sha256": "b6da3cd7409eef8d8a7fa79fc48e89b5c96e83d34a531845809ba8d8bb76039e",
- "size": 56927521,
- "notes_ar": "الإصدار 0.5.0: 28 وصفة مصرية جديدة بقت قابلة للعب فعلًا — ملوخية بالفراخ، فتة لحمة، رقاق، حمام محشي، ممبار، سجق شرقي، كبدة غنم، شيش بربكيو، شاورما، برجر لحمة وفراخ، بيتزا مارجريتا وفراخ، باستا ألفريدو، بطاطس بالبشاميل، أرز بلبن، مهلبية، زلابية، بلح الشام، كحك، غريبة، مشبك، فطير حلو، شاي باللبن، نسكافيه، سحلب باللبن، كوكتيل، وسودا ليمون. الوصفات القابلة للعب بقت 59 بدل 31، وكل واحدة ليها أيقونة ومحطة ومكونات وسعر. 766 فحص ناجح.",
- "notes_en": "v0.5.0: 28 new Egyptian dishes and drinks are now actually playable - molokhia with chicken, fatta with meat, rukak, stuffed pigeon, mombar, oriental sausage, lamb liver, shish barbecue, shawarma, beef and chicken burgers, margherita and chicken pizza, pasta alfredo, potato bechamel, rice pudding, muhalabeya, zalabya, balah el sham, kahk, ghorayeba, meshabek, sweet feteer, tea with milk, nescafe, sahlab with milk, cocktail juice and soda lemon. Playable recipes are 59 instead of 31, each with its own icon, station, ingredients and price. 766 checks green."
+ "version_code": 18,
+ "version_name": "0.5.1",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.5.1/qahwa-0.5.1.apk",
+ "sha256": "2e3a359b8d8bbd21afec0c68da0ebdd78f848f50cb07095706c45dcfd5da0577",
+ "size": 57072809,
+ "notes_ar": "الإصدار 0.5.1: مكتبة الأكل كملت — كل الـ73 وصفة في الفهرس بقت قابلة للعب فعلًا. الجديد في النسخة دي 14 وصفة: سمك سيد، سمك مشوي، جمبري، عرقسوس، تمر هندي، خروب، سوبيا، حمص الشام، قمر الدين، دوم، عصير قصب، عصير جوافة، عصير أفوكادو، عصير بطيخ. ودخل المخزن 12 مكون جديد (سمك، جمبري، عرقسوس، تمر هندي، خروب، قصب، جوافة، أفوكادو، بطيخ، حمص، قمر الدين، دوم) بأسماء وأسعار وتعبئة مصرية. 836 فحص ناجح.",
+ "notes_en": "v0.5.1: the menu is complete - all 73 catalog recipes are now playable. New in this build: 14 recipes (sayyadiya fish, grilled fish, fried shrimp, liquorice, tamarind, carob, soubia, hummus al sham, qamar el din, doum, sugarcane juice, guava juice, avocado juice, watermelon juice) plus 12 new pantry ingredients. 836 checks green."
 }
