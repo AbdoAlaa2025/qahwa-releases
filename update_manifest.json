@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 18,
- "version_name": "0.5.1",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.5.1/qahwa-0.5.1.apk",
- "sha256": "2e3a359b8d8bbd21afec0c68da0ebdd78f848f50cb07095706c45dcfd5da0577",
- "size": 57072809,
- "notes_ar": "الإصدار 0.5.1: مكتبة الأكل كملت — كل الـ73 وصفة في الفهرس بقت قابلة للعب فعلًا. الجديد في النسخة دي 14 وصفة: سمك سيد، سمك مشوي، جمبري، عرقسوس، تمر هندي، خروب، سوبيا، حمص الشام، قمر الدين، دوم، عصير قصب، عصير جوافة، عصير أفوكادو، عصير بطيخ. ودخل المخزن 12 مكون جديد (سمك، جمبري، عرقسوس، تمر هندي، خروب، قصب، جوافة، أفوكادو، بطيخ، حمص، قمر الدين، دوم) بأسماء وأسعار وتعبئة مصرية. 836 فحص ناجح.",
- "notes_en": "v0.5.1: the menu is complete - all 73 catalog recipes are now playable. New in this build: 14 recipes (sayyadiya fish, grilled fish, fried shrimp, liquorice, tamarind, carob, soubia, hummus al sham, qamar el din, doum, sugarcane juice, guava juice, avocado juice, watermelon juice) plus 12 new pantry ingredients. 836 checks green."
+ "version_code": 19,
+ "version_name": "0.5.2",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.5.2/qahwa-0.5.2.apk",
+ "sha256": "2b7d7a6d1bed26e1723ec70a820be71c78bff684ef2453ab145f248853d32da3",
+ "size": 99620127,
+ "notes_ar": "الإصدار 0.5.2: إصلاح التحديث من جوه التطبيق. التطبيق بقى معاه بلجن التثبيت (QahwaUpdateInstaller) اللي بيسلّم الـAPK المتحمّل لمثبّت أندرويد عبر FileProvider، فالتحديث بينزل ويتثبت من غير ما تنزّل الملف بإيدك. وكمان رقم النسخة اللي التطبيق بيقارن بيه بقى صح (كان مثبّت على 5 والتطبيق فاكر نفسه نسخة قديمة فبيقول «في تحديث» وهو آخر نسخة).",
+ "notes_en": "v0.5.2: fixes the in-app updater. The app now ships the QahwaUpdateInstaller plugin that hands the downloaded APK to the Android installer through a FileProvider, so updates download and install from inside the app. The version number the app compares against is correct too (it was stuck at 5, so the app thought it was always out of date)."
 }
