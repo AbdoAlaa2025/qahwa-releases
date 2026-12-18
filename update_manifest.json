@@ -3,8 +3,8 @@
  "version_code": 10,
  "version_name": "0.4.3",
  "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.4.3/qahwa-0.4.3.apk",
- "sha256": "74e45eccb5cf40cff3250641bd205e48a41afb57f0fd6e15d47300da70417e3a",
+ "sha256": "48b0476fd93655d1fd87e2fb837f24f3d43c73670035d3eada7a3442fa24547c",
  "size": 56195782,
- "notes_ar": "الإصدار 0.4.3: فقاعة الكلام بقت فقاعة حقيقية — مستطيل غامق بحد أبيض والكلام جواه بحشو، وذيل قصير عريض بنفس ستايل الفقاعة (غامق بحد أبيض) بيشاور على صاحبها. لو فيه زبون تاني في الطريق، الفقاعة نفسها بتتحرك لفوق أو للجنب بدل ما الذيل يطول ويعدّي على حد. 614/614 فحص ناجح.",
- "notes_en": "v0.4.3: customer speech is now a real bubble - dark rounded rect with a white border and padded text, plus a short wide tail in the same style (dark with white outline) pointing at its owner. When another customer is in the way the bubble itself moves up or sideways instead of the tail growing longer and crossing someone. 614/614 checks green."
+ "notes_ar": "الإصدار 0.4.3: فقاعة الكلام بقت فقاعة حقيقية — مستطيل غامق بحد أبيض والكلام جواه بحشو، وذيل قصير عريض بنفس ستايل الفقاعة (غامق بحد أبيض) بيشاور على صاحبها من فوق راسه. لو فيه زبون تاني في الطريق، الفقاعة نفسها بتتحرك لفوق أو للجنب بدل ما الذيل يطول ويعدّي على حد. 614/614 فحص ناجح.",
+ "notes_en": "v0.4.3: customer speech is now a real bubble - dark rounded rect with a white border and padded text, plus a short wide tail in the same style (dark with white outline) that stops just above its owner's head. When another customer is in the way the bubble itself moves up or sideways instead of the tail growing longer and crossing someone. 614/614 checks green."
 }
