@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 11,
- "version_name": "0.4.4",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.4.4/qahwa-0.4.4.apk",
- "sha256": "8163670a083d57ec6e1aa75963a887aa4b46d465edea27d06a906eac8b3f3765",
- "size": 56195782,
- "notes_ar": "الإصدار 0.4.4: فقاعة الكلام بقت فقاعة حقيقية — مستطيل غامق بحد أبيض والكلام جواه بحشو، وذيل قصير عريض بنفس ستايل الفقاعة (غامق بحد أبيض) بيشاور على صاحبها. لو فيه زبون تاني في الطريق، الفقاعة نفسها بتتحرك لفوق أو للجنب بدل ما الذيل يطول ويعدّي على حد. 614/614 فحص ناجح.",
- "notes_en": "v0.4.4: customer speech is now a real bubble - dark rounded rect with a white border and padded text, plus a short wide tail in the same style (dark with white outline) pointing at its owner. When another customer is in the way the bubble itself moves up or sideways instead of the tail growing longer and crossing someone. 614/614 checks green."
+ "version_code": 12,
+ "version_name": "0.4.5",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.4.5/qahwa-0.4.5.apk",
+ "sha256": "c0988b56f0d99b2d76e30c8bfa61b753bfaf0857ab6236d23ec03af1afa1a253",
+ "size": 56217277,
+ "notes_ar": "الإصدار 0.4.5: نصوص مصريّة مظبوطة — عدّاد الوقت «1 ثانية · 2 ثانيتين · 5 ثواني»، نقاط الخبرة «5 نقاط خبرة»، ووحدات المكوّنات (كوب / 2 كوباية / 3 أكواب). «الستايل» بقت «الطراز»، والمهام بقت «مهام أساسية»، وقفل المستويات بقى بكلام واحد: «يتفتح عند المستوى N». بطاقات التوسعة والأدوار بقت جوه الكارت نفسه، وكل دور له صورة أرضية بتشبه السعر. أرضيات: الأسمنت المخلوط رمادي نضيف، والبلاط النوبي طوب غامق بنقشة. شاي النعناع بقى له صورة بكوباية ونعناع أصغر. مسح الحفظ بقى بيسأل الأول: «إلغاء» ذهبي على اليمين و«امسح» أحمر على الشمال، وخلفية معتّمة. والواجهة الإنجليزية بقت من الشمال للّيمين بالكامل: الهيدر والرايل واللوحات، و«Expansion» بدل «Expand». 640 فحص ناجح.",
+ "notes_en": "v0.4.5: Arabic text cleanup - time counters (1 second / 2 seconds / 5 seconds), XP wording (5 XP), ingredient units (cup / 2 cups / 3 cups). Style is now called taraz, missions are core missions, and every lock reads the same: unlocks at level N. Expansion and floor cards carry their price, status and buy button inside the card, and each floor shows a tile preview that matches its price. Floors: mixed cement is clean grey, Nubian tile is dark clay with a pattern. Mint tea got its own cup art with smaller mint leaves. Deleting a save now asks first: gold Cancel on the right, red Delete on the left, dimmed background. English UI is fully left-to-right now - header, side rail and panels - and the rail says Expansion instead of Expand. 640 checks green."
 }
