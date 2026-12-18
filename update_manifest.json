@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 14,
- "version_name": "0.4.7",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.4.7/qahwa-0.4.7.apk",
- "sha256": "bcd104c68f9a74faeafdaea8d3a21d3adad7e17da47dda3f0235b466dc640e58",
+ "version_code": 15,
+ "version_name": "0.4.8",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.4.8/qahwa-0.4.8.apk",
+ "sha256": "2c3783c76cb35edc9804abdc48156abb7ba25b9742cfee697c1ca26b293205eb",
  "size": 56624501,
- "notes_ar": "الإصدار 0.4.7: الزبون بقى قاعد على الكرسي نفسه — القعدة اتظبطت بالبكسل من رسمة الكرسي (وسط وش القعدة المنسوج، مش أصل البلاطة)، والرجلين بلون البنطلون والجزمة الحقيقيين بعد ما بقينا نقيس اللون من صورة الزبون نفسه. والجزء الفاضي من الصالة بقى يبان بيتجهّز: أرضية أسمنت فاتحة بإطار متقطّع، وكراتين وكومات بلاط وستلات دهان على كل خانة لسه مقفولة، وبتختفي وتقعد الترابيزة أول ما تفتح الخانة. والضغط على أي خانة بيخلي كارت التربيزة يعرض سعرها وحالتها ويشتريها هي بالظبط. وصلّحنا كارت التربيزة في الإنجليزي اللي كان بيغطي الرايل. 620 فحص ناجح.",
- "notes_en": "v0.4.7: customers now sit on the chair itself - the seat is measured in pixels from the chair art (the centre of the woven pad, not the tile origin), and the legs use the real trouser and shoe colours sampled from each character's own sprite. The empty part of the hall now reads as being set up: a lighter screed floor with a dashed border, plus crates, tile stacks and paint cans on every locked spot, which disappear and become a table the moment you open it. Tapping a spot makes the new-table card show that spot and buy that one. Also fixed the English new-table card covering the side rail. 620 checks green."
+ "notes_ar": "الإصدار 0.4.8: الشارع اللي قدام الكافيه بقى فيه ناس ماشية. الكود اللي بيرسم الماشيين كان موجود أصلاً بس مكانش بيتنادى خالص، فكان الشارع فاضي — دلوقتي اتوصّل، وكل ماشي بقى واقف على ارتفاع الرصيف عنده هو (كانوا كلهم بيتحسبوا من ارتفاع ركن واحد فكانوا بيطيروا بره الرصيف)، والكاميرا اتوسّعت شوية لفوق عشان الشارع كله يبان والواحد يبان واقف على رجليه مش متقطّع من نصه. 628 فحص ناجح.",
+ "notes_en": "v0.4.8: the street in front of the cafe now has people walking in it. The walker code existed but was never called, so the street was empty - it is wired up now, and each walker stands at the height of the pavement under its own feet (they were all anchored to one corner, which put them off the pavement), and the camera is framed a little higher so the whole street shows and every walker reads as standing on their feet instead of being cut off at the waist. 628 checks green."
 }
