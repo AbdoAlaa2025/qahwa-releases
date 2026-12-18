@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 15,
- "version_name": "0.4.8",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.4.8/qahwa-0.4.8.apk",
- "sha256": "2c3783c76cb35edc9804abdc48156abb7ba25b9742cfee697c1ca26b293205eb",
+ "version_code": 16,
+ "version_name": "0.4.9",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.4.9/qahwa-0.4.9.apk",
+ "sha256": "41af7f142c13605211f55004dfe68272d214030a05d663b5b023da086b718660",
  "size": 56624501,
- "notes_ar": "الإصدار 0.4.8: الشارع اللي قدام الكافيه بقى فيه ناس ماشية. الكود اللي بيرسم الماشيين كان موجود أصلاً بس مكانش بيتنادى خالص، فكان الشارع فاضي — دلوقتي اتوصّل، وكل ماشي بقى واقف على ارتفاع الرصيف عنده هو (كانوا كلهم بيتحسبوا من ارتفاع ركن واحد فكانوا بيطيروا بره الرصيف)، والكاميرا اتوسّعت شوية لفوق عشان الشارع كله يبان والواحد يبان واقف على رجليه مش متقطّع من نصه. 628 فحص ناجح.",
- "notes_en": "v0.4.8: the street in front of the cafe now has people walking in it. The walker code existed but was never called, so the street was empty - it is wired up now, and each walker stands at the height of the pavement under its own feet (they were all anchored to one corner, which put them off the pavement), and the camera is framed a little higher so the whole street shows and every walker reads as standing on their feet instead of being cut off at the waist. 628 checks green."
+ "notes_ar": "الإصدار 0.4.9: لوحة الطلبات — سطر الأطباق كان رايح ناحية الشمال لوحده وسط كارت كله متظبّط على اليمين، اتظبط وبقى مع باقي السطور، والعدد بقى معزول اتجاهياً عشان «اسم × عدد» مايتقلبوش. وكمان رقم «كام فحص ناجح» في تقارير الإصدارات بقى ثابت: كان الفحص بيتعمل لكل طبق في الطلب وعدد الأطباق عشوائي، فكان العدد بيتغير 626/627/628 من تشغيلة لتشغيلة. 626 فحص ناجح.",
+ "notes_en": "v0.4.9: orders panel - the dish line was the only line in the card sitting on the left while everything else is right-aligned in Arabic; it lines up with the rest now, and the count is direction-isolated so name-times-count cannot flip. The green check count in release notes is stable now too: the test made one check per dish and the dish count is random, so the total drifted between 626/627/628 run to run. 626 checks green."
 }
