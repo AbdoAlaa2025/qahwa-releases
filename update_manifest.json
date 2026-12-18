@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 5,
- "version_name": "0.3.1",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.3.1/qahwa-0.3.1.apk",
- "sha256": "c10ecea500597021e56d2e8f2860be1a58bffa7a530d385ca2e258059afef87f",
- "size": 70035749,
- "notes_ar": "الإصدار ٠٫٣٫١: إصلاح نقط الحروف العربية — «المطبخ» بقت تظهر صح بدل «المطيح» (وزن خط أوضح)، سطر «الزيادة» في لوحة التوسعة بيوريك هتكسب كام بلاطة، وفحص آلي جديد بيتأكد إن نقط الحروف مش بتختفي في أي حجم.",
- "notes_en": "v0.3.1: fixed missing Arabic letter dots (clearer font weight), the expansion panel now shows the tiles you gain, and a new automated test guards letter dots at every UI size."
+ "version_code": 8,
+ "version_name": "0.4.1",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.4.1/qahwa-0.4.1.apk",
+ "sha256": "b32b9d7842abb8eba20c35997ce9548cf1c19e770af3cefc306467d1da58349a",
+ "size": 98750915,
+ "notes_ar": "الإصدار ٠٫٤٫١: خط Almarai في كل الواجهة (الهاء بقت تبان صح: «المهام» بدل «المواهم»)، القاهرة كخط احتياطي، بوستر على كل حيطة، والرايل بيحترم الـsafe area تحت.",
+ "notes_en": "v0.4.1: Almarai across the whole UI (correct medial hah), Cairo as fallback, one poster per wall, and the side rail respects the bottom safe area."
 }
