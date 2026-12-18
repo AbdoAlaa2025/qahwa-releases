@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 19,
- "version_name": "0.5.2",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.5.2/qahwa-0.5.2.apk",
- "sha256": "2b7d7a6d1bed26e1723ec70a820be71c78bff684ef2453ab145f248853d32da3",
- "size": 99620127,
- "notes_ar": "الإصدار 0.5.2: إصلاح التحديث من جوه التطبيق. التطبيق بقى معاه بلجن التثبيت (QahwaUpdateInstaller) اللي بيسلّم الـAPK المتحمّل لمثبّت أندرويد عبر FileProvider، فالتحديث بينزل ويتثبت من غير ما تنزّل الملف بإيدك. وكمان رقم النسخة اللي التطبيق بيقارن بيه بقى صح (كان مثبّت على 5 والتطبيق فاكر نفسه نسخة قديمة فبيقول «في تحديث» وهو آخر نسخة).",
- "notes_en": "v0.5.2: fixes the in-app updater. The app now ships the QahwaUpdateInstaller plugin that hands the downloaded APK to the Android installer through a FileProvider, so updates download and install from inside the app. The version number the app compares against is correct too (it was stuck at 5, so the app thought it was always out of date)."
+ "version_code": 20,
+ "version_name": "0.5.3",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.5.3/qahwa-0.5.3.apk",
+ "sha256": "22c92ff6326893760217c65ddeecae27b75dca362fe6f46be1e8b444f98fd22b",
+ "size": 56968479,
+ "notes_ar": "الإصدار 0.5.3: نفس إصلاح التحديث بتاع 0.5.2، بس الحجم رجع ٥٧ ميجا بدل ٩٩ (ضغط المكتبات الأصلية).",
+ "notes_en": "v0.5.3: same in-app updater fix as 0.5.2, with the APK back to 57 MB instead of 99 (native libraries compressed)."
 }
