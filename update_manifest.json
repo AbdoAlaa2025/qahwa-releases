@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 9,
- "version_name": "0.4.2",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.4.2/qahwa-0.4.2.apk",
- "sha256": "f0b83808039d5848651a0ce4131aae73d4ab365bedcb8ac395190eda1fc1f5ce",
+ "version_code": 10,
+ "version_name": "0.4.3",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.4.3/qahwa-0.4.3.apk",
+ "sha256": "74e45eccb5cf40cff3250641bd205e48a41afb57f0fd6e15d47300da70417e3a",
  "size": 56195782,
- "notes_ar": "الإصدار ٠٫٤٫٢: فقاعات الزباين بقت متباعدة وبكل فقاعة ذيل بيشاور على صاحبها، تعتيم ٥٠٪ ورا اللوحات، اللوحة بتبدأ تحت الشريط العلوي فعداد الفلوس مايتغطّاش، ونظام الطلبات الخارجية (عرض/قبول/تجهيز/تسليم/دفع) مع ٢٢ فحص آلي جديد — ٦١٤/٦١٤ ناجح.",
- "notes_en": "v0.4.2: readable customer bubbles with a tail pointing at their owner, 50% dim behind panels, panels start below the top bar so the money counter stays visible, and the external-orders system (offer/accept/prepare/deliver/pay) with 22 new checks - 614/614 green."
+ "notes_ar": "الإصدار 0.4.3: فقاعة الكلام بقت فقاعة حقيقية — مستطيل غامق بحد أبيض والكلام جواه بحشو، وذيل قصير عريض بنفس ستايل الفقاعة (غامق بحد أبيض) بيشاور على صاحبها. لو فيه زبون تاني في الطريق، الفقاعة نفسها بتتحرك لفوق أو للجنب بدل ما الذيل يطول ويعدّي على حد. 614/614 فحص ناجح.",
+ "notes_en": "v0.4.3: customer speech is now a real bubble - dark rounded rect with a white border and padded text, plus a short wide tail in the same style (dark with white outline) pointing at its owner. When another customer is in the way the bubble itself moves up or sideways instead of the tail growing longer and crossing someone. 614/614 checks green."
 }
