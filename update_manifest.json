@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 25,
- "version_name": "0.5.8",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.5.8/qahwa-0.5.8.apk",
- "sha256": "d46faba975a3e7fac8ee2cb46601ab1a49a0ff964d905b9e8e0526c1f6f9bab7",
+ "version_code": 26,
+ "version_name": "0.5.9",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.5.9/qahwa-0.5.9.apk",
+ "sha256": "178afcb9a87af88165ccba1d790ad3c94f6def8c4b359b41e87527bb81144a74",
  "size": 56993498,
- "notes_ar": "الإصدار 0.5.8: كارت التربيزة الجديدة بقى ارتفاعه واسع كفاية فعنوانه ما يتقصّش، وزر «افتحها» بقى نصه دهبي لما يبقى فعّال.",
- "notes_en": "v0.5.8: the new-table card is tall enough that its title is never clipped, and the open button has gold text when active."
+ "notes_ar": "الإصدار 0.5.9: كارت التربيزة بقى ارتفاعه من محتواه فمش بيتقص، وزر «افتحها» نصه أفتح من إطاره.",
+ "notes_en": "v0.5.9: the table card sizes itself to its content, and the open button text is lighter than its border."
 }
