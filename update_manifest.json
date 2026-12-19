@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 24,
- "version_name": "0.5.7",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.5.7/qahwa-0.5.7.apk",
- "sha256": "e3763dd734740e5444d395a778deb9b2fe663a76dc7623d6cdc82b6f9f23ff3e",
+ "version_code": 25,
+ "version_name": "0.5.8",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.5.8/qahwa-0.5.8.apk",
+ "sha256": "d46faba975a3e7fac8ee2cb46601ab1a49a0ff964d905b9e8e0526c1f6f9bab7",
  "size": 56993498,
- "notes_ar": "الإصدار 0.5.7: أرقام النسب أكبر بدرجة كمان، وهامش كامل لكارت التوسعة عشان العنوان ما يتقصّش، وزر «افتحها» بقى بإطار دهبي لما يبقى فعّال.",
- "notes_en": "v0.5.7: bigger numerals in the percentage lines, full top padding on expansion cards so titles are never clipped, and the «افتحها» button now has a gold border when it is active."
+ "notes_ar": "الإصدار 0.5.8: كارت التربيزة الجديدة بقى ارتفاعه واسع كفاية فعنوانه ما يتقصّش، وزر «افتحها» بقى نصه دهبي لما يبقى فعّال.",
+ "notes_en": "v0.5.8: the new-table card is tall enough that its title is never clipped, and the open button has gold text when active."
 }
