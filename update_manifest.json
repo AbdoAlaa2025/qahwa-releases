@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 26,
- "version_name": "0.5.9",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.5.9/qahwa-0.5.9.apk",
- "sha256": "178afcb9a87af88165ccba1d790ad3c94f6def8c4b359b41e87527bb81144a74",
- "size": 56993498,
- "notes_ar": "الإصدار 0.5.9: كارت التربيزة بقى ارتفاعه من محتواه فمش بيتقص، وزر «افتحها» نصه أفتح من إطاره.",
- "notes_en": "v0.5.9: the table card sizes itself to its content, and the open button text is lighter than its border."
+ "version_code": 27,
+ "version_name": "0.6.0",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.6.0/qahwa-0.6.0.apk",
+ "sha256": "b12009a0d7de4437f4d5e91ec2a1b743c141a1e045e07d67d2de0fd112395ac2",
+ "size": 56997757,
+ "notes_ar": "الإصدار 0.6.0: ساعة اللعبة على الشريط العلوي، ساعات زحمة ١٢–٢ و٦–٨، وشاشة آخر اليوم بالدخل والمصروف والصافي وعدد الزباين اللي مشيوا من غير خدمة.",
+ "notes_en": "v0.6.0: in-game clock in the top bar, rush hours 12-2 and 6-8, and an end-of-day screen with income, spending, net and unserved customers."
 }
