@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 28,
- "version_name": "0.6.1",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.6.1/qahwa-0.6.1.apk",
- "sha256": "1cc9b406ea63cd898ad7a8a2bfddd143fe1f2f07063f98902d32e31308183325",
+ "version_code": 29,
+ "version_name": "0.6.2",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.6.2/qahwa-0.6.2.apk",
+ "sha256": "16f3f8209b85ec5fd5c43f89c113245eca57f33e39a97e1940c5211b5ed3e484",
  "size": 56997757,
- "notes_ar": "الإصدار 0.6.1: لوحة آخر اليوم معتمة ١٠٠٪ وقد محتواها وبتتوسّط الشاشة.",
- "notes_en": "v0.6.1: the end-of-day panel is fully opaque and sized to its content, centered on screen."
+ "notes_ar": "الإصدار 0.6.2: لوحة آخر اليوم بعرض أطول سطر فيها، والمسافة تحت آخر سطر بقت طبيعية.",
+ "notes_en": "v0.6.2: the end-of-day panel is as wide as its longest line, with a natural gap above the button."
 }
