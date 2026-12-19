@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 34,
- "version_name": "0.7.3",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.7.3/qahwa-0.7.3.apk",
- "sha256": "d0f65a862560638f8c4717a499b3794c55879db7057238e384f26009f158164e",
- "size": 57001853,
- "notes_ar": "الإصدار 0.7.3: سطر الأصناف بقى أوضح (٢١px) والموجود والناقص في سطرين منفصلين، و«×» قبل الرقم في كل الشاشات.",
- "notes_en": "v0.7.3: clearer dish line at 21px with separate available/missing rows, and the × sign now sits before the number everywhere."
+ "version_code": 37,
+ "version_name": "0.7.6",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.7.6/qahwa-0.7.6.apk",
+ "sha256": "ca480d99fba682156777117aea6b0f9877413391490b381aef4aa12418778dfa",
+ "size": 57005949,
+ "notes_ar": "الإصدار 0.7.6: الطلب اللي مدته تخلص بيضيع ويتحسب في ملخص الشيفت، وعامل التوصيل بيستلم الطلب ويسلّمه، وكارت الكاترينج بقى بحد ذهبي.",
+ "notes_en": "v0.7.6: expired orders are lost and counted in the shift summary, the courier collects and delivers, and catering cards get a gold border."
 }
