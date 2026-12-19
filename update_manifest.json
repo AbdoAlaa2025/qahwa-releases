@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 22,
- "version_name": "0.5.5",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.5.5/qahwa-0.5.5.apk",
- "sha256": "0d431b6f8e177d5c96a0fe4c86043d92d04e1baca4bf5ff9060df48971127916",
- "size": 56989239,
- "notes_ar": "الإصدار 0.5.5: مراجعة كل النصوص — مفيش شرطة ولا نقطة جنب رقم والقيم الفاضية بقت كلام، النسبة في الشريط العلوي بتظهر فوق الصفر بس، شريط التمرير رفيع ٤ بكسل وبيختفي بعد ثانية، ولوحة الإعدادات بعدت عن حرف الشاشة.",
- "notes_en": "v0.5.5: text sweep so no dash or dot sits next to a number and empty values read as words, the level percentage only shows above zero, the scrollbar is 4px and hides after a second, and the settings panel no longer hugs the screen edge."
+ "version_code": 23,
+ "version_name": "0.5.6",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.5.6/qahwa-0.5.6.apk",
+ "sha256": "69dc4273445aca861e3384f966092c43323fbe833673afc61624bebd78f05b0d",
+ "size": 56993498,
+ "notes_ar": "الإصدار 0.5.6: سطر تقييم واحد في الإعدادات بدل تكرار، وأرقام النسب بقت أكبر بدرجة في سطور القيم عشان الصفر العربي ما يتقريش كنقطة.",
+ "notes_en": "v0.5.6: a single rating line in settings instead of a duplicate, and bigger numerals in the value lines so the Arabic zero no longer reads as a dot."
 }
