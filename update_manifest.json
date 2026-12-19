@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 30,
- "version_name": "0.6.3",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.6.3/qahwa-0.6.3.apk",
- "sha256": "a50a7b4451cefd8cb8f4ec453ce970e9cc551000a0ff2237e2a955659f8c18b3",
- "size": 56997757,
- "notes_ar": "الإصدار 0.6.3: تلميح أول اللعبة بقى «دوس على الموقد أو آلة المشروبات عشان تجهّز الطلب».",
- "notes_en": "v0.6.3: the opening hint now reads clearly: tap the stove or the drinks machine to make the order."
+ "version_code": 31,
+ "version_name": "0.7.0",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.7.0/qahwa-0.7.0.apk",
+ "sha256": "31bbef92732842647587452874f6873923b8baea3f5cb1ccbadf774b7f5e963c",
+ "size": 57001853,
+ "notes_ar": "الإصدار 0.7.0: الطلبات بقت تلات أنواع — توصيل وتيك أواي وكاترينج (من المستوى ٣)، والوقت الباقي بالدقايق، وسطر «ناقصك:» بيقول الأطباق الناقصة.",
+ "notes_en": "v0.7.0: three order kinds (delivery, takeaway, catering from level 3), remaining time in minutes, and a clear missing-items line."
 }
