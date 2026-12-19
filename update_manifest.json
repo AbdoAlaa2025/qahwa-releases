@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 20,
- "version_name": "0.5.3",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.5.3/qahwa-0.5.3.apk",
- "sha256": "22c92ff6326893760217c65ddeecae27b75dca362fe6f46be1e8b444f98fd22b",
- "size": 56968479,
- "notes_ar": "الإصدار 0.5.3: نفس إصلاح التحديث بتاع 0.5.2، بس الحجم رجع ٥٧ ميجا بدل ٩٩ (ضغط المكتبات الأصلية).",
- "notes_en": "v0.5.3: same in-app updater fix as 0.5.2, with the APK back to 57 MB instead of 99 (native libraries compressed)."
+ "version_code": 21,
+ "version_name": "0.5.4",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.5.4/qahwa-0.5.4.apk",
+ "sha256": "b6fc0d7c7100d5584e1464a97cfb7056d938a67b08194443f858ad774eefc538",
+ "size": 56985143,
+ "notes_ar": "الإصدار 0.5.4: تصدير واستيراد الحفظ بمنتقي ملفات النظام مع نسخة أمان قبل أي كتابة فوق الحفظ، تأكيد المسح بالمستوى والفلوس، والأرقام العربية-هندية في كل الواجهة مع الجمع العربي الصح.",
+ "notes_en": "v0.5.4: save export/import through the system file picker with a safety copy before overwriting, delete confirmation with your level and money, and Arabic-Indic numerals across the whole UI with correct plural forms."
 }
