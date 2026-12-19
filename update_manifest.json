@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 37,
- "version_name": "0.7.6",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.7.6/qahwa-0.7.6.apk",
- "sha256": "ca480d99fba682156777117aea6b0f9877413391490b381aef4aa12418778dfa",
- "size": 57005949,
- "notes_ar": "الإصدار 0.7.6: الطلب اللي مدته تخلص بيضيع ويتحسب في ملخص الشيفت، وعامل التوصيل بيستلم الطلب ويسلّمه، وكارت الكاترينج بقى بحد ذهبي.",
- "notes_en": "v0.7.6: expired orders are lost and counted in the shift summary, the courier collects and delivers, and catering cards get a gold border."
+ "version_code": 40,
+ "version_name": "0.7.9",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.7.9/qahwa-0.7.9.apk",
+ "sha256": "fb81b9bbc426426324d544ce217f2b4e06d8e27d4748059e1e007a923c4e916f",
+ "size": 57010045,
+ "notes_ar": "الإصدار 0.7.9: إشعار تحديث في الخلفية كل ٦ ساعات والتطبيق مقفول، مع طلب إذن الإشعارات ورسالة لو مرفوض.",
+ "notes_en": "v0.7.9: background update check every 6 hours with a real notification, plus the notification permission request and a one-time message if it is denied."
 }
