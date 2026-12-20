@@ -49,3 +49,22 @@ PASS 0.10.0 beats 0.9.0 -> 0.10.0 (expected 0.10.0)
 PASS 0.10.0 vs installed 0.10.0 -> null (expected null)
 PASS installed version empty -> null (expected null)
 LOGIC_OK
+
+=== BUILD + VERIFY :: v0.8.0 (vc41) ===
+build_cmd: godot --headless --path . --export-release "Android" build/qahwa-unsigned.apk ; zipalign -p -f 4 ; apksigner sign --ks /workspace/keys/qahwa-release.jks --ks-key-alias qahwa
+
+-- sha256sum على الـAPK المنشور --
+06a1fefa5a8be5bd3c72ce5f5eb9fbcb7f47eecd1fe1134b849378704f5a37eb  /tmp/rel-0.8.0.apk
+rc=0
+
+-- apksigner verify --print-certs --
+Signer #1 certificate DN: CN=Aladdin Advertising, OU=Apps, O=Aladdin, L=Cairo, C=EG
+Signer #1 certificate SHA-256 digest: 65cfcaac09ef06f3db2449d01776aa79cbdd813533a75f893f41338149545d4a
+Signer #1 certificate SHA-1 digest: 1287043aac87fead359317fddce2ac323a91cb3e
+Signer #1 certificate MD5 digest: aa85cff0d338ec43d2df3222ab07576b
+rc=0
+
+-- aapt2 dump badging --
+package: name='com.aladdinadv.qahwetmasryeen' versionCode='41' versionName='0.8.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+install-location:'auto'
+rc=0
