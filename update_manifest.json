@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 40,
- "version_name": "0.7.9",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.7.9/qahwa-0.7.9.apk",
- "sha256": "fb81b9bbc426426324d544ce217f2b4e06d8e27d4748059e1e007a923c4e916f",
- "size": 57010045,
- "notes_ar": "الإصدار 0.7.9: إشعار تحديث في الخلفية كل ٦ ساعات والتطبيق مقفول، مع طلب إذن الإشعارات ورسالة لو مرفوض.",
- "notes_en": "v0.7.9: background update check every 6 hours with a real notification, plus the notification permission request and a one-time message if it is denied."
+ "version_code": 41,
+ "version_name": "0.8.0",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.8.0/qahwa-0.8.0.apk",
+ "sha256": "06a1fefa5a8be5bd3c72ce5f5eb9fbcb7f47eecd1fe1134b849378704f5a37eb",
+ "size": 57005949,
+ "notes_ar": "الإصدار 0.8.0: زبون التيك أواي بييجي يستنى عند الكاشير ويمشي بطلبه، وعقارب الطلبات بتوقف لما الشيفت يخلص أو لوحة مفتوحة.",
+ "notes_en": "v0.8.0: takeaway customers walk in and wait at the counter, and order timers pause when the shift ends or a panel is open."
 }
