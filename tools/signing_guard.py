@@ -409,26 +409,77 @@ def parse_tests(logs):
                 fails.append('%s: %s'%(name.split('/')[-1],m.group(0)[:60]))
     return (max(counts) if counts else 0), fails[:5], ','.join(sorted(n.split('/')[-1] for n in test_logs))[:200]
 
-def bind_apk_to_run(run_id,repo,token,want_sha):
-    """بيربط الـAPK بالـrun: لازم الملف يبقى موجود بنفس البصمة جوه artifact من نفس الـrun."""
-    import io,hashlib
-    arts=_gh('/repos/%s/actions/runs/%s/artifacts?per_page=100'%(repo,run_id),token).get('artifacts',[])
-    if not arts: return None,[],'الـrun %s مالوش artifacts — مش قادر أربط الـAPK بالكوميت'%run_id
-    seen=[]; err=None
-    for a in arts:
-        if a.get('expired'): continue
-        if (a.get('size_in_bytes') or 0) > 300*1024*1024: continue
+def _payload_hash_zip(z):
+    """بصمة محتوى الـAPK من غير META-INF (التوقيع): اسم كل مدخل + محتواه، مرتّبين.
+    التوقيع بيضيف/بيغيّر ملفات META-INF بس، فالبصمة دي بتفضل زي ما هي بعد التوقيع."""
+    import hashlib
+    h = hashlib.sha256()
+    for info in sorted(z.infolist(), key=lambda i: i.filename):
+        n = info.filename
+        if n.startswith('META-INF/'):
+            continue
+        if n.endswith('/'):
+            h.update(b'D' + n.encode('utf-8'))
+            continue
+        data = z.read(n)
+        h.update(b'F' + n.encode('utf-8') + b'\0' + str(len(data)).encode() + b'\0')
+        h.update(data)
+    return h.hexdigest()
+
+
+def _payload_hash_file(path):
+    with zipfile.ZipFile(path) as z:
+        return _payload_hash_zip(z)
+
+
+def bind_apk_to_run(run_id, repo, token, want_sha, apk_path=None):
+    """بيربط الـAPK المنشور بالـrun.
+    الأول: تطابق كامل للملف (لو المرفوع هو نفسه artifact الـrun).
+    التاني: تطابق محتوى الـzip بدون META-INF — يعني نفس البناء بالحرف + توقيع محلي."""
+    import io, hashlib
+    want_payload = None
+    if apk_path:
         try:
-            z=zipfile.ZipFile(io.BytesIO(_download_artifact(a['archive_download_url'],token)))
+            want_payload = _payload_hash_file(apk_path)
         except Exception as e:
-            err='مش قادر أنزّل artifact %s (%s)'%(a.get('name'),str(e)[:60]); continue
+            print('تحذير: مش قادر أحسب بصمة المحتوى للـAPK المنشور (%s)' % str(e)[:60])
+    arts = _gh('/repos/%s/actions/runs/%s/artifacts?per_page=100' % (repo, run_id)).get('artifacts', [])
+    if not arts:
+        return None, [], 'الـrun %s مالوش artifacts — مش قادر أربط الـAPK بالكوميت' % run_id
+    seen = []
+    err = None
+    for a in arts:
+        if a.get('expired'):
+            continue
+        if (a.get('size_in_bytes') or 0) > 300 * 1024 * 1024:
+            continue
+        try:
+            z = zipfile.ZipFile(io.BytesIO(_download_artifact(a['archive_download_url'], token)))
+        except Exception as e:
+            err = 'مش قادر أنزّل artifact %s (%s)' % (a.get('name'), str(e)[:60])
+            continue
         for n in z.namelist():
-            if not n.lower().endswith('.apk'): continue
-            h=hashlib.sha256(z.read(n)).hexdigest(); seen.append((a.get('name'),n,h))
-            if h==want_sha: return (a.get('name'),n,h),seen,None
+            if not n.lower().endswith('.apk'):
+                continue
+            raw = z.read(n)
+            fh = hashlib.sha256(raw).hexdigest()
+            try:
+                ph = _payload_hash_zip(zipfile.ZipFile(io.BytesIO(raw)))
+            except Exception:
+                ph = None
+            seen.append((a.get('name'), n, fh, ph))
+            if fh == want_sha:
+                print('ربط الملف: تطابق كامل file-hash=%s' % fh[:12])
+                return (a.get('name'), n, fh, 'file-hash'), seen, None
+            if want_payload and ph and ph == want_payload:
+                print('ربط المحتوى: payload-hash (بدون META-INF)=%s · file-hash المنشور=%s · file-hash الـartifact=%s'
+                      % (ph[:12], want_sha[:12], fh[:12]))
+                return (a.get('name'), n, ph, 'payload-hash'), seen, None
     if seen:
-        return None,seen,'بصمة الـAPK (%s) مش مطابقة لأي APK جوه artifacts الـrun %s — الملف اللي بترفعه مش هو اللي الـrun بناه'%(want_sha[:12],run_id)
-    return None,seen,('مفيش APK جوه artifacts الـrun %s — مش قادر أربط الـAPK بالكوميت'%run_id if not err else err)
+        return None, seen, ('محتوى الـAPK المنشور (%s) مش مطابق لأي APK جوه artifacts الـrun %s — الملف اللي بترفعه مش من البناء ده'
+                            % ((want_payload or want_sha)[:12], run_id))
+    return None, seen, ('مفيش APK جوه artifacts الـrun %s — مش قادر أربط الـAPK بالكوميت' % run_id if not err else err)
+
 
 def _public(url):
     """بينزّل لينك عام (اللوج المنشور) من غير أي توكن."""
@@ -450,7 +501,7 @@ def _read_log(txt,has_tests):
     rc0=bool(_re.search(r'BUILD SUCCESSFUL|\brc\s*=\s*0\b|exit code 0\b|^OK$|RESULT:\s*PASS|SUMMARY:[^\n]*\b0 failed',txt,flags=_re.M|_re.I))
     return count_tests(txt), fails[:6], rc0
 
-def verify_proof(proof_path,repo_expected,has_tests,token,mode='ci'):
+def verify_proof(proof_path,repo_expected,has_tests,token,mode='ci',apk_path=None):
     errs=[]; info={}
     try:
         p=json.load(open(proof_path,encoding='utf-8'))
@@ -540,9 +591,9 @@ def verify_proof(proof_path,repo_expected,has_tests,token,mode='ci'):
     if not good: errs.append('الـrun %s مفيهوش خطوة %s ناجحة'%(run_id,'بناء/تثبيت' if has_tests is False else 'تستات'))
     else: info['proof_step']=good[0][1]
     if errs: return errs,info
-    hit,seen,berr=bind_apk_to_run(run_id,repo,token,apk_sha)
+    hit,seen,berr=bind_apk_to_run(run_id,repo,token,apk_sha,apk_path)
     info['artifacts_checked']=[x[0] for x in seen]
-    if hit: info['bound_artifact']={'artifact':hit[0],'file':hit[1]}
+    if hit: info['bound_artifact']={'artifact':hit[0],'file':hit[1],'bound_by':hit[3],'hash':hit[2]}
     else: errs.append(berr)
     return errs,info
 
@@ -626,7 +677,7 @@ def main():
             token=os.environ.get('GITHUB_TOKEN') or os.environ.get('GH_TOKEN') or ''
             apk_sha=hashlib.sha256(open(a.apk,'rb').read()).hexdigest()
             mode=(entry or {}).get('proof_mode') or pol.get('proof_mode') or 'ci'
-            perrs,pinfo=verify_proof(a.proof,a.repo or (entry or {}).get('repo'),has_tests,token,mode)
+            perrs,pinfo=verify_proof(a.proof,a.repo or (entry or {}).get('repo'),has_tests,token,mode,a.apk)
             proof=json.load(open(a.proof,encoding='utf-8')) if os.path.exists(a.proof) else {}
             if str(proof.get('apk_sha256') or '').lower()!=apk_sha:
                 perrs.append('apk_sha256 في الإثبات مش بصمة الملف اللي بترفعه')
