@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 45,
- "version_name": "0.8.4",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.8.4-vc45/qahwa-0.8.4.apk",
- "sha256": "f0a949f79ad50932fc159a650eebf36f3a66cb1f87911edbee3f46a9b4d89801",
- "size": 46398492,
- "notes_ar": "الإصدار 0.8.4: شاشة التحميل بقت بتعرض التحديث من جواها — النسخة الجديدة، وحجم التنزيل بالميجا، وسؤال واي فاي قبل أي تنزيل كبير — وبعدها الواجهة الرئيسية (الاسم والشكل) وبعدها تحميل الجرافيك وبعدها اللعب. وكمان: سجادة دافية واحدة على أرض فاضية، والماشيين في الشارع مبقوش يتقطعوا تحت الشاشة.",
- "notes_en": "0.8.4: the loading screen now shows the update inside it (new version, download size in MB, and a wifi question before a big download), then the main menu (name and character), then the graphics loading, then play. Also: one warm rug on open floor, and street walkers are no longer cut at the bottom edge."
+ "version_code": 47,
+ "version_name": "0.8.6",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.8.6-vc47/qahwa-0.8.6.apk",
+ "sha256": "8f678832e4b11a8db55798b7ec005b606c135c3441b57c1f1bf3e3eada82251d",
+ "size": 46596808,
+ "notes_ar": "٠.٨.٦\n• شريط التنقل الجديد: ٤ أيقونات مرسومة تحت يمين (الطلبات · الوصفات · السوق · المزيد) بدل ٨ أزرار نص على اليمين — الكافيه بقى واخد الشاشة كلها.\n• شارة حمرا بعدد الطلبات المستنية على أيقونة الطلبات.\n• بانل «المزيد»: المهام والمخزون والعمال والتوسعة والإعدادات.\n• كارت «تربيزة جديدة» بقى شريط رفيع تحت الشريط العلوي بدل الكارت الكبير.\n• نافذة التحديث: متوسطة في النص، زرار «بعدين» ظاهر، الحجم بالميجا بدل الثواني، والملاحظات الطويلة بتمرّر من غير ما تزق الأزرار.",
+ "notes_en": "0.8.6\n- New bottom-right icon bar: Orders, Recipes, Shop, More (drawn icons) replacing the 8 text buttons on the right rail; the cafe now uses the full screen.\n- Red badge with the number of pending orders on the Orders icon.\n- \"More\" panel: missions, inventory, staff, expansion, settings.\n- The \"new table\" card is now a thin strip under the top bar.\n- Update dialog: centered, visible \"Later\" button, size in MB, long notes scroll without pushing the buttons out."
 }
