@@ -3,8 +3,8 @@
  "version_code": 43,
  "version_name": "0.8.2",
  "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.8.2-vc43/qahwa-0.8.2.apk",
- "sha256": "b72d8e565a09227a2a155afdd2f0775d6abdaeaf109f1d3faa211e64d080029a",
+ "sha256": "c42b5495d786afe345616481a4153668e914d37791797240dd18caf7bd1c6108",
  "size": 46398492,
- "notes_ar": "الإصدار 0.8.2: استايل كافيه جديد بالكامل (حيطة وأثاث وأرضية وكراكتيرات chibi)، شاشة تحميل للجرافيك، بروفايل محلي بالاسم والشكل، وسؤال الواي فاي قبل التحديث الكبير.",
- "notes_en": "0.8.2: new cafe style, graphics loading screen, local profile, wifi question before large updates."
+ "notes_ar": "الإصدار 0.8.2: استايل كافيه جديد بالكامل (حيطة وأثاث وأرضية وكراكتيرات chibi)، شاشة تحميل للجرافيك، بروفايل محلي بالاسم والشكل، سؤال الواي فاي قبل التحديث الكبير، وسجادة دافية بحجم مناسب في مكان فاضي — والماشيين في الشارع مبقوش يتقطعوا تحت الشاشة.",
+ "notes_en": "0.8.2: new cafe style, graphics loading screen, local profile, wifi question before large updates, warm smaller rug placed clear of props, street walkers no longer cut at the bottom edge."
 }
