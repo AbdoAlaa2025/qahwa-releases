@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 52,
- "version_name": "0.9.2",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.9.2-vc52/qahwa-0.9.2.apk",
- "sha256": "73b4a9806c10aa9057380aad6d501b028b8cec110091044451158f441a9c9b11",
+ "version_code": 53,
+ "version_name": "0.9.3",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.9.3-vc53/qahwa-0.9.3.apk",
+ "sha256": "7abd769d0cc8e51894c20fc563c17847ebd794a2ea274446ee9b8a70fd01c04f",
  "size": 46605163,
- "notes_ar": "٠.٩.٢\n• متوسط التقييم بقى يتكتب صح: «٥» بدل «٥.٠» — الرقم والنجوم بقوا متفقين.\n• «ترابيزة جديدة» بدل «تربيزة».\n• سطر شاشة التحميل بقى «بنشوف لو فيه نسخة أحدث» بدل تكرار اسم الخطوة.",
- "notes_en": "0.9.2\n- Rating average shows \"5\" instead of \"5.0\", so the number and the gold stars agree.\n- Table card wording: \"ترابيزة جديدة\".\n- Loading screen hint no longer repeats the step name."
+ "notes_ar": "٠.٩.٣\n• شاشة تحميل الجرافيك: سطر الخطوة بيقول اللي بيحصل («بنجهّز الصور» → «بنجهّز الكافيه»)، والشريط بيقف على ١٠٠٪ قبل ما تدخل.\n• سطر لوج HUD_STARS: المتوسط وعدد التقييمات والنجوم الملوّنة.",
+ "notes_en": "0.9.3\n- Graphics loading screen: the step line names the real step (\"preparing images\" then \"preparing the cafe\"), and the bar holds at 100% before entering.\n- HUD_STARS log line: average, review count and filled stars."
 }
