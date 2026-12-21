@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 43,
- "version_name": "0.8.2",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.8.2/qahwa-0.8.2.apk",
- "sha256": "b72d8e565a09227a2a155afdd2f0775d6abdaeaf109f1d3faa211e64d080029a",
- "size": 46398492,
- "notes_ar": "الإصدار 0.8.2: استايل كافيه جديد بالكامل (حيطة وأثاث وأرضية وكراكترات chibi)، شاشة تحميل للجرافيك، بروفايل محلي بالاسم والشكل، وسؤال الواي فاي قبل التحديث الكبير.",
- "notes_en": "0.8.2: full new cafe style (walls, furniture, floor, chibi characters), graphics loading screen, local profile (name + look), and a Wi-Fi/data question before large updates."
+ "version_code": 41,
+ "version_name": "0.8.0",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.8.0/qahwa-0.8.0.apk",
+ "sha256": "06a1fefa5a8be5bd3c72ce5f5eb9fbcb7f47eecd1fe1134b849378704f5a37eb",
+ "size": 57005949,
+ "notes_ar": "الإصدار 0.8.0: زبون التيك أواي بييجي يستنى عند الكاشير ويمشي بطلبه، وعقارب الطلبات بتوقف لما الشيفت يخلص أو لوحة مفتوحة.",
+ "notes_en": "v0.8.0: takeaway customers walk in and wait at the counter, and order timers pause when the shift ends or a panel is open."
 }
