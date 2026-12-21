@@ -34,15 +34,15 @@ test_table_slots.gd                          8 checks, 0 failed
 RESULT: PASS
 WARNING: 4 RIDs of type "CanvasItem" were leaked.
    at: _free_rids (servers/rendering/renderer_canvas_cull.cpp:2735)
-WARNING: 17 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+WARNING: 19 ObjectDB instances were leaked at exit (run with `--verbose` for details).
    at: cleanup (core/object/object.cpp:2609)
 ERROR: 4 resources still in use at exit (run with --verbose for details).
    at: clear (core/io/resource.cpp:822)
 rc=0
 Note: /workspace/qahwa-082/tools/android/updater/UpdateNotifier.java uses or overrides a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
-PASS real feed, installed = newest (0.8.2-vc43) -> null (expected null)
-PASS real feed, installed 0.0.1 -> 0.8.2-vc43 (expected 0.8.2-vc43)
+PASS real feed, installed = newest (0.8.0) -> null (expected null)
+PASS real feed, installed 0.0.1 -> 0.8.0 (expected 0.8.0)
 PASS real feed, installed 99.0.0 -> null (expected null)
 PASS draft+prerelease ignored -> 0.7.3 (expected 0.7.3)
 PASS draft+prerelease, already newest -> null (expected null)
