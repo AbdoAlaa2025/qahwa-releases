@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 44,
- "version_name": "0.8.3",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.8.3-vc44/qahwa-0.8.3.apk",
- "sha256": "cd240f8e30b046eacaf7d2b720b2afc915c2b19948158b8cdea19a7a6e0dfaac",
+ "version_code": 45,
+ "version_name": "0.8.4",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.8.4-vc45/qahwa-0.8.4.apk",
+ "sha256": "f0a949f79ad50932fc159a650eebf36f3a66cb1f87911edbee3f46a9b4d89801",
  "size": 46398492,
- "notes_ar": "الإصدار 0.8.0: استايل كافيه جديد بالكامل (حيطة وأثاث وأرضية وكراكتيرات chibi)، شاشة تحميل للجرافيك، وبروفايل محلي بالاسم والشكل.",
- "notes_en": "0.8.0: new cafe style, graphics loading screen, local profile."
+ "notes_ar": "الإصدار 0.8.4: شاشة التحميل بقت بتعرض التحديث من جواها — النسخة الجديدة، وحجم التنزيل بالميجا، وسؤال واي فاي قبل أي تنزيل كبير — وبعدها الواجهة الرئيسية (الاسم والشكل) وبعدها تحميل الجرافيك وبعدها اللعب. وكمان: سجادة دافية واحدة على أرض فاضية، والماشيين في الشارع مبقوش يتقطعوا تحت الشاشة.",
+ "notes_en": "0.8.4: the loading screen now shows the update inside it (new version, download size in MB, and a wifi question before a big download), then the main menu (name and character), then the graphics loading, then play. Also: one warm rug on open floor, and street walkers are no longer cut at the bottom edge."
 }
