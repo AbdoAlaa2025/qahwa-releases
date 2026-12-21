@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 51,
- "version_name": "0.9.1",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.9.1-vc51/qahwa-0.9.1.apk",
- "sha256": "cf1ecee58ad27d646cb28b066a5338253c8d94754d6ad9529f41039545969025",
+ "version_code": 52,
+ "version_name": "0.9.2",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.9.2-vc52/qahwa-0.9.2.apk",
+ "sha256": "73b4a9806c10aa9057380aad6d501b028b8cec110091044451158f441a9c9b11",
  "size": 46605163,
- "notes_ar": "٠.٨.٨\n• فقاعة الزبون بقت صورة الطبق المطلوب بدل نص.\n• شريط كروت الأطباق تحت: دوس على الكارت يخدم الزبون المستني، ياكل، ويدفع.\n• الكاميرا قرّبت: الكافيه بقى واخد الشاشة كلها.\n• أرقام الشريط العلوي (المستوى والفلوس) بقت أكبر.\n• شريط الأيقونات بيلزق في الركن يمين مهما كان مقاس الشاشة.",
- "notes_en": "0.8.6\n- New bottom-right icon bar: Orders, Recipes, Shop, More (drawn icons) replacing the 8 text buttons on the right rail; the cafe now uses the full screen.\n- Red badge with the number of pending orders on the Orders icon.\n- \"More\" panel: missions, inventory, staff, expansion, settings.\n- The \"new table\" card is now a thin strip under the top bar.\n- Update dialog: centered, visible \"Later\" button, size in MB, long notes scroll without pushing the buttons out."
+ "notes_ar": "٠.٩.٢\n• متوسط التقييم بقى يتكتب صح: «٥» بدل «٥.٠» — الرقم والنجوم بقوا متفقين.\n• «ترابيزة جديدة» بدل «تربيزة».\n• سطر شاشة التحميل بقى «بنشوف لو فيه نسخة أحدث» بدل تكرار اسم الخطوة.",
+ "notes_en": "0.9.2\n- Rating average shows \"5\" instead of \"5.0\", so the number and the gold stars agree.\n- Table card wording: \"ترابيزة جديدة\".\n- Loading screen hint no longer repeats the step name."
 }
