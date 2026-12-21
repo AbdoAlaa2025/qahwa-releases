@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 41,
- "version_name": "0.8.0",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.8.0/qahwa-0.8.0.apk",
- "sha256": "06a1fefa5a8be5bd3c72ce5f5eb9fbcb7f47eecd1fe1134b849378704f5a37eb",
- "size": 57005949,
+ "version_code": 43,
+ "version_name": "0.8.2",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.8.2-vc43/qahwa-0.8.2.apk",
+ "sha256": "450d0c706ae3908d63343893ffa7f5eba182d81f5ab9c6581634c5e36904d6e0",
+ "size": 46398492,
  "notes_ar": "الإصدار 0.8.0: استايل كافيه جديد بالكامل (حيطة وأثاث وأرضية وكراكتيرات chibi)، شاشة تحميل للجرافيك، وبروفايل محلي بالاسم والشكل.",
  "notes_en": "0.8.0: new cafe style, graphics loading screen, local profile."
 }
