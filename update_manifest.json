@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 53,
- "version_name": "0.9.3",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.9.3-vc53/qahwa-0.9.3.apk",
- "sha256": "7abd769d0cc8e51894c20fc563c17847ebd794a2ea274446ee9b8a70fd01c04f",
- "size": 46605163,
- "notes_ar": "٠.٩.٣\n• شاشة تحميل الجرافيك: سطر الخطوة بيقول اللي بيحصل («بنجهّز الصور» → «بنجهّز الكافيه»)، والشريط بيقف على ١٠٠٪ قبل ما تدخل.\n• سطر لوج HUD_STARS: المتوسط وعدد التقييمات والنجوم الملوّنة.",
- "notes_en": "0.9.3\n- Graphics loading screen: the step line names the real step (\"preparing images\" then \"preparing the cafe\"), and the bar holds at 100% before entering.\n- HUD_STARS log line: average, review count and filled stars."
+ "version_code": 54,
+ "version_name": "0.9.4",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.9.4-vc54/qahwa-0.9.4.apk",
+ "sha256": "c7b08c0332926b891702b3255616b150cca28999e3ba1772ee8535cfe3a3e0dd",
+ "size": 46605241,
+ "notes_ar": "٠.٩.٤\n• شريط تحميل الجرافيك بقى بيقيس شغل حقيقي: ٢٩١ صورة بدل صورة واحدة.",
+ "notes_en": "0.9.4\n- The graphics loading bar now measures real work: 291 images instead of 1."
 }
