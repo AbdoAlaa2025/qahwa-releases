@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 57,
- "version_name": "0.9.7",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.9.7-vc57/qahwa-0.9.7.apk",
- "sha256": "0d201eb3c70bdde72fb5aefb2b6f346ee17bb60a29b5edcfa2f747657c5ccc6e",
+ "version_code": 58,
+ "version_name": "0.9.8",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.9.8-vc58/qahwa-0.9.8.apk",
+ "sha256": "917da801500791aedadec7f01ef3eaea3bb184c3dfe6316e97d020c0b0ea7c90",
  "size": 46609337,
- "notes_ar": "٠.٩.٧\nنسخة اختبار لمسار التحديث — مفيش تغييرات جديدة للمستخدم غير إن التطبيق بقى يسجّل نتيجة التثبيت في اللوج.",
- "notes_en": "0.9.7\n- Update-path test release: no user-facing changes beyond logging the install result."
+ "notes_ar": "٠.٩.٨\nأداة فحص داخلي لمسار التحديث: التطبيق بيقدر يجرب التثبيت من ملف إعداد بدل الدوس، وبيسجّل كل خطوة في اللوج.",
+ "notes_en": "0.9.8\n- Internal self-test for the update path: the app can run the install flow from a config file and logs every step."
 }
