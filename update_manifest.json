@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 55,
- "version_name": "0.9.5",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.9.5-vc55/qahwa-0.9.5.apk",
- "sha256": "1187e1410180dda88c23296b6ce63a7f97c3c30eae3380f49cfa99bd57753130",
+ "version_code": 56,
+ "version_name": "0.9.6",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.9.6-vc56/qahwa-0.9.6.apk",
+ "sha256": "da81c9515024fc69195d0116385c7657cfead22cd56a562840a76fe3a05ccaf9",
  "size": 46609337,
- "notes_ar": "٠.٩.٥\nاتضاف تسجيل لأخطاء مسار التحديث بدل ما كانت بتتشال في صمت، عشان لو التثبيت فشل نعرف السبب من اللوج.",
- "notes_en": "0.9.5\n- Update-path failures are now logged instead of being swallowed, so we can see the reason in the log."
+ "notes_ar": "٠.٩.٦\nاللعبة بقت تطبع في اللوج موضع زر التحديث ونتيجة التثبيت، عشان نعرف بالظبط وقف فين لو حصلت مشكلة.",
+ "notes_en": "0.9.6\n- The app now logs the update button position and the install result, so a failure shows exactly where it stopped."
 }
