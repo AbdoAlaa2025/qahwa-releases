@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 61,
- "version_name": "0.10.1",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.1-vc61/qahwa-0.10.1.apk",
- "sha256": "9290c76abddb54875fcce7711f73fb96c0651b5081872f265f1f35e4521453d4",
- "size": 48756076,
- "notes_ar": "٠.١٠.١\nشاشة الدخول بقت على طبق ثيم ٢٠٢٧ المعتمد نفسه: «قهوة المصريين» و«٢٠٢٧» و«سنة جديدة سعيدة» في مستطيلاتها بالبكسل، ونفس مقاس الموك بالظبط، وشريط تحميل رفيع قصير. الطبق بيتقص من الجنبين على أي شاشة أضيق من ٢٠:٩ والنص بيفضل في مكانه.",
- "notes_en": "0.10.1\n- The entry screen now sits on the approved 2027 plate itself: name, 2027 and the New Year greeting placed in their exact pixel rectangles at the mock's own text size, with a thin short loading line. The plate crops at the sides on any screen narrower than 20:9 and the text stays in place."
+ "version_code": 62,
+ "version_name": "0.10.2",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.2-vc62/qahwa-0.10.2.apk",
+ "sha256": "79037449f52e6f2f90b977113fe19854c24ffc8d9cd946b792f95c108e7055b7",
+ "size": 48760172,
+ "notes_ar": "٠.١٠.٢\nالسوق بقى فيه بحث بالاسم وخانة فلترة: «الكل» و«في متناولي» و«مفتوح». البحث بيتخطى التشكيل والهمزات، والفلتر بيفضل معاك وانت بتغيّر التاب.",
+ "notes_en": "0.10.2\n- The shop now has name search and filters: All, Affordable and Unlocked. Search ignores Arabic diacritics and hamza forms, and your filter stays with you when you switch tabs."
 }
