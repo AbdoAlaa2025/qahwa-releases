@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 54,
- "version_name": "0.9.4",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.9.4-vc54/qahwa-0.9.4.apk",
- "sha256": "c7b08c0332926b891702b3255616b150cca28999e3ba1772ee8535cfe3a3e0dd",
- "size": 46605241,
- "notes_ar": "٠.٩.٤\n• شريط تحميل الجرافيك بقى بيقيس شغل حقيقي: ٢٩١ صورة بدل صورة واحدة.",
- "notes_en": "0.9.4\n- The graphics loading bar now measures real work: 291 images instead of 1."
+ "version_code": 55,
+ "version_name": "0.9.5",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.9.5-vc55/qahwa-0.9.5.apk",
+ "sha256": "1187e1410180dda88c23296b6ce63a7f97c3c30eae3380f49cfa99bd57753130",
+ "size": 46609337,
+ "notes_ar": "٠.٩.٥\nزر التحديث بقى بيفتح شاشة التثبيت فعلًا — كان بيحاول يقرا الملف بمسار مش موجود في التطبيق، فكان بيسكت من غير ما يعمل حاجة.",
+ "notes_en": "0.9.5\n- The in-app update button now really opens the install screen."
 }
