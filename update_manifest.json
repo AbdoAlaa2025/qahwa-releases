@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 60,
- "version_name": "0.10.0",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.0-vc60/qahwa-0.10.0.apk",
- "sha256": "89ba5c80f58d93c335fe450fc14ebb89b5422e4f4631e51e53657d09f9a478cd",
- "size": 46761111,
- "notes_ar": "٠.١٠.٠\nشاشة الدخول بقت بثيم ٢٠٢٧: «قهوة المصريين» و«٢٠٢٧» و«سنة جديدة سعيدة» بخط Lalezar على خلفية كريمية، بحركة دخول هادية وشريط تحميل حقيقي.",
- "notes_en": "0.10.0\n- The entry screen now carries the 2027 theme: name, 2027 and a New Year greeting in Lalezar on a warm cream background, with a quiet entrance animation."
+ "version_code": 61,
+ "version_name": "0.10.1",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.1-vc61/qahwa-0.10.1.apk",
+ "sha256": "9290c76abddb54875fcce7711f73fb96c0651b5081872f265f1f35e4521453d4",
+ "size": 48756076,
+ "notes_ar": "٠.١٠.١\nشاشة الدخول بقت على طبق ثيم ٢٠٢٧ المعتمد نفسه: «قهوة المصريين» و«٢٠٢٧» و«سنة جديدة سعيدة» في مستطيلاتها بالبكسل، ونفس مقاس الموك بالظبط، وشريط تحميل رفيع قصير. الطبق بيتقص من الجنبين على أي شاشة أضيق من ٢٠:٩ والنص بيفضل في مكانه.",
+ "notes_en": "0.10.1\n- The entry screen now sits on the approved 2027 plate itself: name, 2027 and the New Year greeting placed in their exact pixel rectangles at the mock's own text size, with a thin short loading line. The plate crops at the sides on any screen narrower than 20:9 and the text stays in place."
 }
