@@ -5,6 +5,6 @@
  "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.9.5-vc55/qahwa-0.9.5.apk",
  "sha256": "1187e1410180dda88c23296b6ce63a7f97c3c30eae3380f49cfa99bd57753130",
  "size": 46609337,
- "notes_ar": "٠.٩.٥\nزر التحديث كان بيطلب مسار ملف مش موجود في التطبيق، فكان بيسكت من غير ما يعمل حاجة — المسار اتصلح، ولو لسه مش بيفتح شاشة التثبيت ابعتلنا اللوج.",
- "notes_en": "0.9.5\n- The update button asked for a file path that does not exist in the app and failed silently; the path is fixed. If the install screen still does not open, send us the log."
+ "notes_ar": "٠.٩.٥\nاتضاف تسجيل لأخطاء مسار التحديث بدل ما كانت بتتشال في صمت، عشان لو التثبيت فشل نعرف السبب من اللوج.",
+ "notes_en": "0.9.5\n- Update-path failures are now logged instead of being swallowed, so we can see the reason in the log."
 }
