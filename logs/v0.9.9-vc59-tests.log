@@ -1,0 +1,900 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+=== QAHWET EL MASRYEEN :: TEST RUN ===
+test_data.gd                               375 checks, 0 failed
+test_reviews.gd                             18 checks, 0 failed
+test_stars.gd                                7 checks, 0 failed
+test_save_io.gd                             28 checks, 0 failed
+test_day_clock.gd                           13 checks, 0 failed
+test_orders_kinds.gd                        44 checks, 0 failed
+test_orders_fail.gd                         12 checks, 0 failed
+test_localization.gd                        29 checks, 0 failed
+test_economy.gd                             13 checks, 0 failed
+test_progression.gd                         10 checks, 0 failed
+test_cooking.gd                             15 checks, 0 failed
+test_missions.gd                            11 checks, 0 failed
+test_orders.gd                              19 checks, 0 failed
+test_orders_panel.gd                        26 checks, 0 failed
+test_staff.gd                               43 checks, 0 failed
+test_menu.gd                                27 checks, 0 failed
+test_kitchen.gd                             31 checks, 0 failed
+test_counters.gd                            26 checks, 0 failed
+ERROR: Unable to open file: res://.godot/imported/nav_orders.png-400325d6bc4487f64c29f68e8baee791.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_expansion.gd:29)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/unit/test_orders_panel.gd:107)
+ERROR: Failed loading resource: res://.godot/imported/nav_orders.png-400325d6bc4487f64c29f68e8baee791.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_expansion.gd:29)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/unit/test_orders_panel.gd:107)
+ERROR: Failed loading resource: res://assets/art/ui/nav_orders.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_expansion.gd:29)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/unit/test_orders_panel.gd:107)
+ERROR: Unable to open file: res://.godot/imported/nav_recipes.png-54d43f2ba2015c85f1e40bd9c8a0912b.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_expansion.gd:29)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/unit/test_orders_panel.gd:107)
+ERROR: Failed loading resource: res://.godot/imported/nav_recipes.png-54d43f2ba2015c85f1e40bd9c8a0912b.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_expansion.gd:29)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/unit/test_orders_panel.gd:107)
+ERROR: Failed loading resource: res://assets/art/ui/nav_recipes.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_expansion.gd:29)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/unit/test_orders_panel.gd:107)
+ERROR: Unable to open file: res://.godot/imported/nav_shop.png-ee2fb7709ad60dc579acd8945343bca0.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_expansion.gd:29)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/unit/test_orders_panel.gd:107)
+ERROR: Failed loading resource: res://.godot/imported/nav_shop.png-ee2fb7709ad60dc579acd8945343bca0.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_expansion.gd:29)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/unit/test_orders_panel.gd:107)
+ERROR: Failed loading resource: res://assets/art/ui/nav_shop.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_expansion.gd:29)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/unit/test_orders_panel.gd:107)
+ERROR: Unable to open file: res://.godot/imported/nav_more.png-0230544d7e034d02459aecd91b96f95d.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_expansion.gd:29)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/unit/test_orders_panel.gd:107)
+ERROR: Failed loading resource: res://.godot/imported/nav_more.png-0230544d7e034d02459aecd91b96f95d.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_expansion.gd:29)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/unit/test_orders_panel.gd:107)
+ERROR: Failed loading resource: res://assets/art/ui/nav_more.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_expansion.gd:29)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/unit/test_orders_panel.gd:107)
+HUD_MONEY ٨٢٠٠ ج.م raw=8200
+HUD_STARS avg=— n=0 filled=0
+test_expansion.gd                           36 checks, 0 failed
+test_save.gd                                23 checks, 0 failed
+ERROR: Unable to open file: res://.godot/imported/nav_orders.png-400325d6bc4487f64c29f68e8baee791.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_placement.gd:22)
+ERROR: Failed loading resource: res://.godot/imported/nav_orders.png-400325d6bc4487f64c29f68e8baee791.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_placement.gd:22)
+ERROR: Failed loading resource: res://assets/art/ui/nav_orders.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_placement.gd:22)
+ERROR: Unable to open file: res://.godot/imported/nav_recipes.png-54d43f2ba2015c85f1e40bd9c8a0912b.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_placement.gd:22)
+ERROR: Failed loading resource: res://.godot/imported/nav_recipes.png-54d43f2ba2015c85f1e40bd9c8a0912b.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_placement.gd:22)
+ERROR: Failed loading resource: res://assets/art/ui/nav_recipes.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_placement.gd:22)
+ERROR: Unable to open file: res://.godot/imported/nav_shop.png-ee2fb7709ad60dc579acd8945343bca0.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_placement.gd:22)
+ERROR: Failed loading resource: res://.godot/imported/nav_shop.png-ee2fb7709ad60dc579acd8945343bca0.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_placement.gd:22)
+ERROR: Failed loading resource: res://assets/art/ui/nav_shop.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_placement.gd:22)
+ERROR: Unable to open file: res://.godot/imported/nav_more.png-0230544d7e034d02459aecd91b96f95d.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_placement.gd:22)
+ERROR: Failed loading resource: res://.godot/imported/nav_more.png-0230544d7e034d02459aecd91b96f95d.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_placement.gd:22)
+ERROR: Failed loading resource: res://assets/art/ui/nav_more.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/unit/test_placement.gd:22)
+HUD_MONEY ٣٠٠ ج.م raw=300
+HUD_STARS avg=— n=0 filled=0
+test_placement.gd                           18 checks, 0 failed
+test_offline.gd                              7 checks, 0 failed
+test_updater.gd                             15 checks, 0 failed
+test_audio.gd                               67 checks, 0 failed
+test_art_manifest.gd                         7 checks, 0 failed
+test_release_notes.gd                        8 checks, 0 failed
+test_scripts_parse.gd                        2 checks, 0 failed
+ERROR: Unable to open file: res://.godot/imported/nav_orders.png-400325d6bc4487f64c29f68e8baee791.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_ui_numerals.gd:63)
+ERROR: Failed loading resource: res://.godot/imported/nav_orders.png-400325d6bc4487f64c29f68e8baee791.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_ui_numerals.gd:63)
+ERROR: Failed loading resource: res://assets/art/ui/nav_orders.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_ui_numerals.gd:63)
+ERROR: Unable to open file: res://.godot/imported/nav_recipes.png-54d43f2ba2015c85f1e40bd9c8a0912b.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_ui_numerals.gd:63)
+ERROR: Failed loading resource: res://.godot/imported/nav_recipes.png-54d43f2ba2015c85f1e40bd9c8a0912b.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_ui_numerals.gd:63)
+ERROR: Failed loading resource: res://assets/art/ui/nav_recipes.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_ui_numerals.gd:63)
+ERROR: Unable to open file: res://.godot/imported/nav_shop.png-ee2fb7709ad60dc579acd8945343bca0.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_ui_numerals.gd:63)
+ERROR: Failed loading resource: res://.godot/imported/nav_shop.png-ee2fb7709ad60dc579acd8945343bca0.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_ui_numerals.gd:63)
+ERROR: Failed loading resource: res://assets/art/ui/nav_shop.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_ui_numerals.gd:63)
+ERROR: Unable to open file: res://.godot/imported/nav_more.png-0230544d7e034d02459aecd91b96f95d.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_ui_numerals.gd:63)
+ERROR: Failed loading resource: res://.godot/imported/nav_more.png-0230544d7e034d02459aecd91b96f95d.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_ui_numerals.gd:63)
+ERROR: Failed loading resource: res://assets/art/ui/nav_more.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_ui_numerals.gd:63)
+HUD_MONEY ١٢٦٤ ج.م raw=1264
+HUD_STARS avg=— n=0 filled=0
+test_ui_numerals.gd                         22 checks, 0 failed
+ERROR: Unable to open file: res://.godot/imported/nav_orders.png-400325d6bc4487f64c29f68e8baee791.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_touch.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_ui_numerals.gd:100)
+ERROR: Failed loading resource: res://.godot/imported/nav_orders.png-400325d6bc4487f64c29f68e8baee791.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_touch.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_ui_numerals.gd:100)
+ERROR: Failed loading resource: res://assets/art/ui/nav_orders.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_touch.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_ui_numerals.gd:100)
+ERROR: Unable to open file: res://.godot/imported/nav_recipes.png-54d43f2ba2015c85f1e40bd9c8a0912b.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_touch.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_ui_numerals.gd:100)
+ERROR: Failed loading resource: res://.godot/imported/nav_recipes.png-54d43f2ba2015c85f1e40bd9c8a0912b.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_touch.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_ui_numerals.gd:100)
+ERROR: Failed loading resource: res://assets/art/ui/nav_recipes.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_touch.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_ui_numerals.gd:100)
+ERROR: Unable to open file: res://.godot/imported/nav_shop.png-ee2fb7709ad60dc579acd8945343bca0.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_touch.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_ui_numerals.gd:100)
+ERROR: Failed loading resource: res://.godot/imported/nav_shop.png-ee2fb7709ad60dc579acd8945343bca0.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_touch.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_ui_numerals.gd:100)
+ERROR: Failed loading resource: res://assets/art/ui/nav_shop.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_touch.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_ui_numerals.gd:100)
+ERROR: Unable to open file: res://.godot/imported/nav_more.png-0230544d7e034d02459aecd91b96f95d.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_touch.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_ui_numerals.gd:100)
+ERROR: Failed loading resource: res://.godot/imported/nav_more.png-0230544d7e034d02459aecd91b96f95d.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_touch.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_ui_numerals.gd:100)
+ERROR: Failed loading resource: res://assets/art/ui/nav_more.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_touch.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_ui_numerals.gd:100)
+HUD_MONEY ٣٠٠ ج.م raw=300
+HUD_STARS avg=— n=0 filled=0
+test_touch.gd                                5 checks, 0 failed
+ERROR: Unable to open file: res://.godot/imported/nav_orders.png-400325d6bc4487f64c29f68e8baee791.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_customers.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_touch.gd:76)
+ERROR: Failed loading resource: res://.godot/imported/nav_orders.png-400325d6bc4487f64c29f68e8baee791.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_customers.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_touch.gd:76)
+ERROR: Failed loading resource: res://assets/art/ui/nav_orders.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_customers.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_touch.gd:76)
+ERROR: Unable to open file: res://.godot/imported/nav_recipes.png-54d43f2ba2015c85f1e40bd9c8a0912b.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_customers.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_touch.gd:76)
+ERROR: Failed loading resource: res://.godot/imported/nav_recipes.png-54d43f2ba2015c85f1e40bd9c8a0912b.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_customers.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_touch.gd:76)
+ERROR: Failed loading resource: res://assets/art/ui/nav_recipes.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_customers.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_touch.gd:76)
+ERROR: Unable to open file: res://.godot/imported/nav_shop.png-ee2fb7709ad60dc579acd8945343bca0.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_customers.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_touch.gd:76)
+ERROR: Failed loading resource: res://.godot/imported/nav_shop.png-ee2fb7709ad60dc579acd8945343bca0.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_customers.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_touch.gd:76)
+ERROR: Failed loading resource: res://assets/art/ui/nav_shop.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_customers.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_touch.gd:76)
+ERROR: Unable to open file: res://.godot/imported/nav_more.png-0230544d7e034d02459aecd91b96f95d.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_customers.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_touch.gd:76)
+ERROR: Failed loading resource: res://.godot/imported/nav_more.png-0230544d7e034d02459aecd91b96f95d.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_customers.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_touch.gd:76)
+ERROR: Failed loading resource: res://assets/art/ui/nav_more.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_customers.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_touch.gd:76)
+HUD_MONEY ٣٠٠ ج.م raw=300
+HUD_STARS avg=— n=0 filled=0
+test_customers.gd                           10 checks, 0 failed
+ERROR: Unable to open file: res://.godot/imported/nav_orders.png-400325d6bc4487f64c29f68e8baee791.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_seating.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_customers.gd:63)
+ERROR: Failed loading resource: res://.godot/imported/nav_orders.png-400325d6bc4487f64c29f68e8baee791.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_seating.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_customers.gd:63)
+ERROR: Failed loading resource: res://assets/art/ui/nav_orders.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_seating.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_customers.gd:63)
+ERROR: Unable to open file: res://.godot/imported/nav_recipes.png-54d43f2ba2015c85f1e40bd9c8a0912b.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_seating.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_customers.gd:63)
+ERROR: Failed loading resource: res://.godot/imported/nav_recipes.png-54d43f2ba2015c85f1e40bd9c8a0912b.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_seating.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_customers.gd:63)
+ERROR: Failed loading resource: res://assets/art/ui/nav_recipes.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_seating.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_customers.gd:63)
+ERROR: Unable to open file: res://.godot/imported/nav_shop.png-ee2fb7709ad60dc579acd8945343bca0.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_seating.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_customers.gd:63)
+ERROR: Failed loading resource: res://.godot/imported/nav_shop.png-ee2fb7709ad60dc579acd8945343bca0.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_seating.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_customers.gd:63)
+ERROR: Failed loading resource: res://assets/art/ui/nav_shop.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_seating.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_customers.gd:63)
+ERROR: Unable to open file: res://.godot/imported/nav_more.png-0230544d7e034d02459aecd91b96f95d.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_seating.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_customers.gd:63)
+ERROR: Failed loading resource: res://.godot/imported/nav_more.png-0230544d7e034d02459aecd91b96f95d.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_seating.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_customers.gd:63)
+ERROR: Failed loading resource: res://assets/art/ui/nav_more.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_seating.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_customers.gd:63)
+HUD_MONEY ٣٠٠ ج.م raw=300
+HUD_STARS avg=— n=0 filled=0
+test_seating.gd                             31 checks, 0 failed
+ERROR: Unable to open file: res://.godot/imported/nav_orders.png-400325d6bc4487f64c29f68e8baee791.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_table_slots.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_seating.gd:104)
+ERROR: Failed loading resource: res://.godot/imported/nav_orders.png-400325d6bc4487f64c29f68e8baee791.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_table_slots.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_seating.gd:104)
+ERROR: Failed loading resource: res://assets/art/ui/nav_orders.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_table_slots.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_seating.gd:104)
+ERROR: Unable to open file: res://.godot/imported/nav_recipes.png-54d43f2ba2015c85f1e40bd9c8a0912b.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_table_slots.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_seating.gd:104)
+ERROR: Failed loading resource: res://.godot/imported/nav_recipes.png-54d43f2ba2015c85f1e40bd9c8a0912b.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_table_slots.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_seating.gd:104)
+ERROR: Failed loading resource: res://assets/art/ui/nav_recipes.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_table_slots.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_seating.gd:104)
+ERROR: Unable to open file: res://.godot/imported/nav_shop.png-ee2fb7709ad60dc579acd8945343bca0.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_table_slots.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_seating.gd:104)
+ERROR: Failed loading resource: res://.godot/imported/nav_shop.png-ee2fb7709ad60dc579acd8945343bca0.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_table_slots.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_seating.gd:104)
+ERROR: Failed loading resource: res://assets/art/ui/nav_shop.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_table_slots.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_seating.gd:104)
+ERROR: Unable to open file: res://.godot/imported/nav_more.png-0230544d7e034d02459aecd91b96f95d.ctex.
+   at: _load_data (scene/resources/compressed_texture.cpp:45)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_table_slots.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_seating.gd:104)
+ERROR: Failed loading resource: res://.godot/imported/nav_more.png-0230544d7e034d02459aecd91b96f95d.ctex.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_table_slots.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_seating.gd:104)
+ERROR: Failed loading resource: res://assets/art/ui/nav_more.png.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _build_bottom_bar (res://scripts/ui/hud.gd:214)
+       [1] _ready (res://scripts/ui/hud.gd:74)
+       [2] _ready (res://scripts/gameplay/cafe_view.gd:85)
+       [3] run (res://tests/integration/test_table_slots.gd:9)
+       [4] _run_file (res://tests/test_runner.gd:70)
+       [5] _ready (res://tests/test_runner.gd:53)
+       [6] _run_file (res://tests/test_runner.gd:82)
+       [7] run (res://tests/integration/test_seating.gd:104)
+HUD_MONEY ٣٠٠ ج.م raw=300
+HUD_STARS avg=— n=0 filled=0
+test_table_slots.gd                          8 checks, 0 failed
+
+=== SUMMARY: 1006 checks, 1006 passed, 0 failed ===
+RESULT: PASS
+WARNING: 6 RIDs of type "CanvasItem" were leaked.
+   at: _free_rids (servers/rendering/renderer_canvas_cull.cpp:2735)
+WARNING: 23 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)
+ERROR: 4 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)
+rc=0
+Note: /workspace/qahwa3/tools/android/updater/UpdateNotifier.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+PASS real feed, installed = newest (0.9.8-vc58) -> null (expected null)
+PASS real feed, installed 0.0.1 -> 0.9.8-vc58 (expected 0.9.8-vc58)
+PASS real feed, installed 99.0.0 -> null (expected null)
+PASS draft+prerelease ignored -> 0.7.3 (expected 0.7.3)
+PASS draft+prerelease, already newest -> null (expected null)
+PASS empty list -> null (expected null)
+PASS garbage json -> null (expected null)
+PASS 0.10.0 beats 0.9.0 -> 0.10.0 (expected 0.10.0)
+PASS 0.10.0 vs installed 0.10.0 -> null (expected null)
+PASS installed version empty -> null (expected null)
+LOGIC_OK
