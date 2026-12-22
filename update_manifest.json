@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 57,
- "version_name": "0.9.7",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.9.7-vc57/qahwa-0.9.7.apk",
- "sha256": "0d201eb3c70bdde72fb5aefb2b6f346ee17bb60a29b5edcfa2f747657c5ccc6e",
- "size": 46609337,
- "notes_ar": "٠.٩.٧\nنسخة اختبار لمسار التحديث — مفيش تغييرات جديدة للمستخدم غير إن التطبيق بقى يسجّل نتيجة التثبيت في اللوج.",
- "notes_en": "0.9.7\n- Update-path test release: no user-facing changes beyond logging the install result."
+ "version_code": 60,
+ "version_name": "0.10.0",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.0-vc60/qahwa-0.10.0.apk",
+ "sha256": "89ba5c80f58d93c335fe450fc14ebb89b5422e4f4631e51e53657d09f9a478cd",
+ "size": 46761111,
+ "notes_ar": "٠.١٠.٠\nشاشة الدخول بقت بثيم ٢٠٢٧: «قهوة المصريين» و«٢٠٢٧» و«سنة جديدة سعيدة» بخط Lalezar على خلفية كريمية، بحركة دخول هادية وشريط تحميل حقيقي.",
+ "notes_en": "0.10.0\n- The entry screen now carries the 2027 theme: name, 2027 and a New Year greeting in Lalezar on a warm cream background, with a quiet entrance animation."
 }
