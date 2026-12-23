@@ -1,0 +1,18 @@
+# tests for v0.10.4-vc64 — real output of tools/preflight.sh on the build tree
+# started 2026-12-23T10:02:32Z
+== 1/2 فحص التخطيط ==
+TOPKEY note   owner=documentation only (مش بيتقرأ في الكود)
+TOPKEY door   owner=cafe_view.gd / placement_controller.gd / expansion_manager.gd
+TOPKEY items  owner=game_state.gd reset() -> GameState.placed
+TOPKEY table_slots owner=cafe_view.gd _build_table_slots() / expansion_manager.gd
+DOOR tile=[0.0, 5.0] in_grid=true
+ITEMKEYS { "item_id": 35, "tile": 35, "rot": 34, "wall_scale": 2, "hang": 2 }
+COUNTS items_in_file=35 placed=35
+POSTER 0_7        tile=0_7 hang file=89 used=89 | scale file=1.00 used=1.00 | dx file=0 used=0 -> OK
+POSTER 1_0        tile=1_0 hang file=54 used=54 | scale file=1.00 used=1.00 | dx file=0 used=0 -> OK
+AUDIT RESULT: OK — كل مفتاح في الملف بيتقرأ وكل عنصر متطبّق زي ما هو
+== 2/2 الاختبارات ==
+=== SUMMARY: 1072 checks, 1072 passed, 0 failed ===
+RESULT: PASS
+PREFLIGHT: OK — البناء مسموح
+preflight_rc=0
