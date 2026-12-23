@@ -100,6 +100,23 @@ jobs:
           [ $found -eq 0 ] && echo "مفيش ملف تحديث فيه اسم حزمة"
           true
 
+      - name: فحص وصف الإصدار (لازم يقول غيّر إيه للمستخدم)
+        # سياسة السجل المركزي: changelog_required=true يعني مفيش إصدار منشور بوصف فاضي
+        # أو «release vX-vcN». الحارس المشترك نفسه اللي بيستخدمه مسار النشر المحلي.
+        if: github.event_name == 'release' || inputs.tag != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if [ "$(jq -r '.changelog_required // false' /tmp/fp.json)" != "true" ]; then
+            echo "السياسة مش بتطلب وصف تغيير (changelog_required=false) — اتخطى"
+            exit 0
+          fi
+          gh release view "$REL_TAG" --repo "${{ github.repository }}" --json body --jq '.body // ""' > /tmp/release-body.txt
+          echo "— وصف الإصدار المنشور:"
+          cat /tmp/release-body.txt
+          python3 tools/changelog_guard.py --body-file /tmp/release-body.txt --tag "$REL_TAG"
+
       - name: فحص إثبات التستات (لازم مربوط بـrun من GitHub)
         if: github.event_name == 'release' || inputs.tag != ''
         run: |
