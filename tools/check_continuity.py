@@ -69,7 +69,16 @@ def facts(path):
     return f
 
 
-def list_apk_releases(repo, token, exclude_tag=None):
+def release_created_at(repo, token, tag):
+    """وقت إنشاء الإصدار اللي بنفحصه — عشان نقارن باللي قبله هو، مش بأحدث إصدار في الريبو.
+    من غير كده تعديل وصف إصدار قديم بيقارنه بأحدث نسخة ويرفضها ويرجّعها draft."""
+    try:
+        return _gh('/repos/%s/releases/tags/%s' % (repo, tag), token).get('created_at')
+    except Exception:
+        return None
+
+
+def list_apk_releases(repo, token, exclude_tag=None, before_created_at=None):
     out = []
     for page in (1, 2, 3):
         rels = _gh('/repos/%s/releases?per_page=100&page=%d' % (repo, page), token)
@@ -79,6 +88,8 @@ def list_apk_releases(repo, token, exclude_tag=None):
             if r.get('draft') or r.get('prerelease'):
                 continue
             if exclude_tag and r.get('tag_name') == exclude_tag:
+                continue
+            if before_created_at and (r.get('created_at') or '') >= before_created_at:
                 continue
             apks = [a for a in r.get('assets', []) if a['name'].lower().endswith('.apk')]
             if apks:
@@ -102,7 +113,7 @@ def download_asset(asset, token, dest):
     return dest
 
 
-def find_previous(repo, token, tag, pkg, cand, workdir, registry):
+def find_previous(repo, token, tag, pkg, cand, workdir, registry, before_created_at=None):
     """أحدث إصدار منشور قبل الحالي فيه APK لنفس الحزمة.
     بيرجع (status, facts, tag, repo): status = 'ok' | 'none' (مفيش إصدارات خالص) | 'error'."""
     repos = [repo]
@@ -120,7 +131,7 @@ def find_previous(repo, token, tag, pkg, cand, workdir, registry):
     read_ok = 0
     for rp in repos:
         try:
-            cands = list_apk_releases(rp, token, exclude_tag=tag)
+            cands = list_apk_releases(rp, token, exclude_tag=tag, before_created_at=before_created_at)
         except Exception as e:
             problems.append('قائمة إصدارات %s: %s' % (rp, e))
             continue
@@ -233,7 +244,9 @@ def main():
             res['errors'].append('مفيش توكن GitHub — مش قادر أجيب الإصدار المنشور اللي قبله')
         else:
             work = tempfile.mkdtemp(prefix='cont-')
-            status, prev, ptag, prepo = find_previous(a.repo, tok, a.tag, new['package'], new, work, a.registry)
+            before = release_created_at(a.repo, tok, a.tag) if a.tag else None
+            status, prev, ptag, prepo = find_previous(a.repo, tok, a.tag, new['package'], new, work, a.registry,
+                                                      before_created_at=before)
             if status == 'none':
                 if a.allow_first_release:
                     res['notes'].append('مفيش أي إصدار منشور قبل كده لنفس الحزمة — أول إصدار، التتابع مش منطبق')
