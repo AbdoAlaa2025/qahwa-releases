@@ -119,7 +119,7 @@ jobs:
           python3 tools/notes_gate.py --file /tmp/release-body.txt --tag "$REL_TAG"
 
       - name: فحص إثبات التستات (لازم مربوط بـrun من GitHub)
-        if: github.event_name == 'release' || inputs.tag != ''
+        if: (github.event_name == 'release' && github.event.action == 'published') || inputs.tag != ''
         run: |
           set -euo pipefail
           mkdir -p /tmp/proof
@@ -177,15 +177,20 @@ jobs:
           rc=0
           for f in "${files[@]}"; do
             echo "— $f"
-            python3 tools/signing_guard.py --apk "$f" --registry /tmp/fp.json \
-              --proof /tmp/proof/test-proof.json --repo "${{ github.repository }}" --require-proof || rc=1
+            if [ "${{ github.event_name }}" = "release" ] && [ "${{ github.event.action }}" = "edited" ]; then
+              # تعديل وصف إصدار قديم: فحص التوقيع والحزمة بس — الإثبات والتتابع مش بيتغيّروا بتعديل نص
+              python3 tools/signing_guard.py --apk "$f" --registry /tmp/fp.json --check-only || rc=1
+            else
+              python3 tools/signing_guard.py --apk "$f" --registry /tmp/fp.json \
+                --proof /tmp/proof/test-proof.json --repo "${{ github.repository }}" --require-proof || rc=1
+            fi
           done
           exit $rc
 
       - name: فحص التتابع الفعلي (مقارنة بالـAPK المنشور اللي قبله)
+        if: (github.event_name == 'release' && github.event.action == 'published') || inputs.tag != ''
         # التتابع مش الشهادة بس: نفس applicationId، نفس الشهادة (أو سلسلة تدوير
         # بتوصل من شهادة المنشور القديم)، وversionCode أكبر. أي واحدة تفشل = رفض.
-        if: github.event_name == 'release' || inputs.tag != ''
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
