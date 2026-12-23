@@ -115,7 +115,8 @@ jobs:
           gh release view "$REL_TAG" --repo "${{ github.repository }}" --json body --jq '.body // ""' > /tmp/release-body.txt
           echo "— وصف الإصدار المنشور:"
           cat /tmp/release-body.txt
-          python3 tools/changelog_guard.py --body-file /tmp/release-body.txt --tag "$REL_TAG"
+          python3 tools/notes_gate.py --self-test
+          python3 tools/notes_gate.py --file /tmp/release-body.txt --tag "$REL_TAG"
 
       - name: فحص إثبات التستات (لازم مربوط بـrun من GitHub)
         if: github.event_name == 'release' || inputs.tag != ''
