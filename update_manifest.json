@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 65,
- "version_name": "0.10.5",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.5-vc65/qahwa-0.10.5.apk",
- "sha256": "e5f72fe02925102ab9790f0707ef2ceb3d62ededbf4f906dc32c5963480a6157",
+ "version_code": 66,
+ "version_name": "0.10.6",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.6-vc66/qahwa-0.10.6.apk",
+ "sha256": "d0610f68d00968fd863bfa603c38d330006eb2d6958f252f87fc8c03c4f512c8",
  "size": 49735391,
- "notes_ar": "٠.١٠.٥\n- اللعبة بقت تفتح على شاشة البداية بصورتها الكاملة من أول لحظة، بدل شاشة غامقة فاضية كانت بتقعد ثواني.\n- شاشة تحضير الصور ونافذة التحديث بقوا بنفس شكل شاشة البداية الجديد.\n- القائمة الرئيسية بقت بلون القهوة، والشخصية اللي مختارها باينة، ولو لسه مختارتش أول شخصية بتتحدد لوحدها.",
+ "notes_ar": "٠.١٠.٦\n- الواجهة كلها بقت بلون القهوة: الشريط اللي فوق، وبانلات السوق والمطبخ، وأيقونات التنقل تحت — بقوا نفس شكل شاشة البداية.\n- كارت التربيزة الجديدة بقى يقولك ليه الزرار مقفول: «يفتح عند المستوى ٣» بالأحمر، ولما تبقى جاهزة بيكتب «جاهزة» بالأخضر.\n- الأرقام والنصوص في الشريط العلوي بقت أوضح على الخلفية الجديدة.",
  "notes_en": "0.10.2\n- The shop now has name search and filters: All, Affordable and Unlocked. Search ignores Arabic diacritics and hamza forms, and your filter stays with you when you switch tabs."
 }
