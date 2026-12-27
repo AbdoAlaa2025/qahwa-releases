@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 67,
- "version_name": "0.10.7",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.7-vc67/qahwa-0.10.7.apk",
- "sha256": "ae23b8913681e638e9e576b74539a16bccd1e78503b5fa3839b4ac6650d1dd70",
+ "version_code": 68,
+ "version_name": "0.10.8",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.8-vc68/qahwa-0.10.8.apk",
+ "sha256": "7bb9b8b0f7cb1479a4639efa2cceb8274d16015f458d68f8fc515a6f068f8192",
  "size": 49739487,
- "notes_ar": "٠.١٠.٧\n- السطر اللي تحت في الشاشة الرئيسية بقى أكبر وأغمق، فحالة الحفظ وكلمة «أوفلاين» ورقم النسخة بقوا يتقروا بسهولة.\n- الأزرار والعناصر الملزوقة تحت في الشاشات بقت فوق شريط النظام، فمش بتتغطى على الموبايلات اللي شاشتها طويلة أو فيها كاميرا في نص الشاشة.",
+ "notes_ar": "0.10.8\n- الأرقام في اللعبة كلها بقت لاتينية: المستوى والفلوس والساعة والتقييم والأسعار — 320 ج.م و8:26 بدل ٣٢٠ ج.م و٨:٢٦.\n- صينية الأطباق تحت بقت على قد الأطباق اللي فيها، مش كارت عريض فاضي.\n- كارت التربيزة الجديدة بقى أوسع، فالسعر وشرط الفتح ما بيتغطوش بزرار «افتحها»، والمسافات في الشريط العلوي بقت أوسع.",
  "notes_en": "0.10.2\n- The shop now has name search and filters: All, Affordable and Unlocked. Search ignores Arabic diacritics and hamza forms, and your filter stays with you when you switch tabs."
 }
