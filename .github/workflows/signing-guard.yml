@@ -86,9 +86,11 @@ jobs:
           echo "registry version: $(jq -r '.version' /tmp/fp.json) — apps: $(jq -r '.apps | length' /tmp/fp.json)"
 
       - name: فحص سكربتات البناء (تستات بتفشل من غير ما توقف)
+        id: chk_scripts
         run: python3 tools/test_rc_scan.py --root .
 
       - name: فحص إعدادات تصدير Godot (مفتاح debug)
+        id: chk_export
         run: |
           set -euo pipefail
           found=0
@@ -106,6 +108,7 @@ jobs:
           echo "إعدادات التصدير نضيفة"
 
       - name: فحص ملف التحديث (signer_sha256 إجباري)
+        id: chk_update
         run: |
           set -euo pipefail
           found=0
@@ -130,6 +133,7 @@ jobs:
           true
 
       - name: فحص وصف الإصدار (لازم يقول غيّر إيه للمستخدم)
+        id: chk_notes
         # سياسة السجل المركزي: changelog_required=true يعني مفيش إصدار منشور بوصف فاضي
         # أو «release vX-vcN». الحارس المشترك نفسه اللي بيستخدمه مسار النشر المحلي.
         if: github.event_name == 'release' || inputs.tag != ''
@@ -148,6 +152,7 @@ jobs:
           python3 tools/notes_gate.py --file /tmp/release-body.txt --tag "$REL_TAG"
 
       - name: فحص إثبات التستات (لازم مربوط بـrun من GitHub)
+        id: chk_proof
         if: (github.event_name == 'release' && github.event.action == 'published') || inputs.tag != ''
         run: |
           set -euo pipefail
@@ -204,6 +209,7 @@ jobs:
           echo "::warning::اللوج لسه مش بيرجّع 200 بعد ٣ محاولات — الحارس هو اللي هيقرر"
 
       - name: فحص أصول الإصدار
+        id: chk_assets
         if: github.event_name == 'release' || inputs.tag != ''
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -231,6 +237,7 @@ jobs:
           exit $rc
 
       - name: فحص التتابع الفعلي (مقارنة بالـAPK المنشور اللي قبله)
+        id: chk_chain
         if: (github.event_name == 'release' && github.event.action == 'published') || inputs.tag != ''
         # التتابع مش الشهادة بس: نفس applicationId، نفس الشهادة (أو سلسلة تدوير
         # بتوصل من شهادة المنشور القديم)، وversionCode أكبر. أي واحدة تفشل = رفض.
@@ -319,10 +326,33 @@ jobs:
           fi
           exit $rc
 
+      - name: الحكم — مخالفة مكتوبة ولا عطل بنية تحتية؟
+        id: verdict
+        if: always()
+        run: |
+          set -uo pipefail
+          : > /tmp/violation.txt
+          add() { if [ "$1" = "failure" ]; then echo "$2" >> /tmp/violation.txt; fi; }
+          add "${{ steps.chk_scripts.outcome }}" "سكربتات البناء"
+          add "${{ steps.chk_export.outcome }}" "إعدادات تصدير Godot"
+          add "${{ steps.chk_update.outcome }}" "ملف التحديث (signer_sha256)"
+          add "${{ steps.chk_notes.outcome }}" "وصف الإصدار"
+          add "${{ steps.chk_proof.outcome }}" "إثبات التستات"
+          add "${{ steps.chk_assets.outcome }}" "أصول الإصدار (التوقيع/الحزمة)"
+          add "${{ steps.chk_chain.outcome }}" "التتابع مع الـAPK السابق"
+          if [ -s /tmp/violation.txt ]; then
+            echo "VIOLATIONS:"; cat /tmp/violation.txt
+            echo "violation=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "NO_VIOLATION — مفيش دليل مخالفة، الإصدار مايتسحبش"
+            echo "violation=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: إيقاف النشر لو الحارس رفض
         # بس لما يكون فيه **مخالفة حقيقية**. عطل شبكة أو مشكلة في الوركفلو نفسه
         # مش سبب لسحب إصدار سليم من النشر (حصلت مرتين وخلّت الفيد 404).
-        if: failure() && steps.main_check.outcome != 'failure' && steps.registry.outcome != 'failure' && (github.event_name == 'release' || inputs.tag != '')
+        # السحب محتاج **دليل مخالفة مكتوب** (/tmp/violation.txt) — مش مجرد غياب نجاح.
+        if: failure() && steps.verdict.outputs.violation == 'true' && (github.event_name == 'release' || inputs.tag != '')
         run: |
           gh release edit "${{ env.REL_TAG }}" --draft
           echo "::error::الإصدار ${{ env.REL_TAG }} رجع draft — مش منشور لحد ما يتصلح"
