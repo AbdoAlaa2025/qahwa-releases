@@ -53,7 +53,15 @@ jobs:
       - name: جلب السجل المركزي
         run: |
           set -euo pipefail
-          curl -fsSL "$REGISTRY_URL" -o /tmp/fp.json
+          # raw.githubusercontent بيرجّع 503 مؤقتًا — بنحاول ٦ مرات قبل ما نعتبره فشل
+          # (فشل الجلب هنا كان بيرجّع إصدار سليم draft في صمت)
+          ok=0
+          for i in 1 2 3 4 5 6; do
+            if curl -fsSL --retry 3 --retry-delay 2 --max-time 30 "$REGISTRY_URL" -o /tmp/fp.json; then ok=1; break; fi
+            echo "registry fetch attempt $i failed — retrying"
+            sleep $((i * 3))
+          done
+          [ "$ok" = "1" ] || { echo "::error::تعذّر جلب السجل المركزي بعد ٦ محاولات — مش بنرجّع الإصدار draft بسبب عطل شبكة"; exit 1; }
           echo "registry version: $(jq -r '.version' /tmp/fp.json) — apps: $(jq -r '.apps | length' /tmp/fp.json)"
 
       - name: فحص سكربتات البناء (تستات بتفشل من غير ما توقف)
