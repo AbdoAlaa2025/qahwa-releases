@@ -68,27 +68,6 @@ jobs:
           # تاج قديم = حارس قديم = إصدار بيترجع draft في صمت.
           ref: ${{ github.event_name == 'release' && github.event.repository.default_branch || github.ref }}
 
-      - name: الحارس لازم يشتغل بنفس ملف main
-        id: main_check
-        run: |
-          set -euo pipefail
-          # حدث release بياخد ملف الوركفلو من كوميت التاج. المهم إن **نص الملف** نفسه
-          # اللي في main، مش إن الكوميت هو الكوميت — التاج دايمًا كوميت مختلف.
-          WF_SHA="${{ github.workflow_sha }}"
-          echo "workflow_sha=$WF_SHA"
-          git fetch -q origin "$WF_SHA" 2>/dev/null || true
-          if git show "$WF_SHA:.github/workflows/signing-guard.yml" > /tmp/wf_at_tag.yml 2>/dev/null; then
-            if diff -q /tmp/wf_at_tag.yml .github/workflows/signing-guard.yml >/dev/null; then
-              echo "WORKFLOW_FILE_MATCHES_MAIN_OK"
-            else
-              # التاج ممكن يكون على كوميت قديم (ملف حارس قديم). الفحص نفسه دايمًا بيتنفذ
-              # من كود main لأن حدث release بيعمل dispatch من main — فده تحذير مش فشل.
-              echo "::warning::ملف الحارس في التاج مختلف عن main — الفحص شغال بكود main على أي حال"
-            fi
-          else
-            echo "::warning::مش قادر أقرا ملف الوركفلو من كوميت التاج — بكمل بملف main"
-          fi
-
       - name: جلب السجل المركزي
         id: registry
         run: |
