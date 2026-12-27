@@ -33,9 +33,27 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # حدث release بياخد ملف الوركفلو من كوميت التاج. عشان نضمن إن الفحص دايمًا
+  # بالقواعد الحالية، الحدث بيعمل حاجة واحدة: يعيد تشغيل الحارس من main بالتاج ده.
+  dispatch_main:
+    if: github.event_name == 'release'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+      contents: read
+    steps:
+      - name: أعد تشغيل الحارس من main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run signing-guard.yml --repo "${{ github.repository }}" --ref main \
+            -f tag="${{ github.event.release.tag_name }}"
+          echo "DISPATCHED_ON_MAIN tag=${{ github.event.release.tag_name }}"
+
   guard:
     # إصدار draft مش منشور أصلًا — مفيش لزوم نفحصه، ومنمنع أي لوب بعد ما نرجّعه draft.
-    if: (github.event_name != 'release' || github.event.release.draft == false)
+    # حدث release مبقى بيشغّل الفحص هنا (بيقفل dispatch_main فوق) — الفحص دايمًا من main
+    if: github.event_name != 'release' 
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
