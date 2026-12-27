@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 76,
- "version_name": "0.10.16",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.16-vc76/qahwa-0.10.16.apk",
- "sha256": "2f4a8950d4734ec538db8b32e032abdf8cab5c2e3ad05bb9d6bc3b26060c759c",
+ "version_code": 77,
+ "version_name": "0.10.17",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.17-vc77/qahwa-0.10.17.apk",
+ "sha256": "70a32602daa1b052018ff607c4c57ba988c3328ca62bff7a6c2304d9b60680e6",
  "size": 49743583,
- "notes_ar": "0.10.16\n- البانل بقى يقصر على المحتوى: لو الكروت قليلة مفيش فراغ ميت تحت.\n- السكرول بيقف على حدود الكروت، فمش هتلاقي كارت مقطوع نصّه عند حرف البانل.\n- آخر كارت بيبان كامل، وفيه فراغ تحته.\n- قايمة الطلبات بتقول حالة كل طلب: «مستني» أو «بيتحضر · 40 ثانية» أو «جاهز للتقديم».",
+ "notes_ar": "0.10.17\n- البانل بيفضل جوّه الشاشة مهما كتر المحتوى: حرفه السفلي باين دايمًا والقايمة بتسكرول جوّاه.\n- لو الكروت قليلة البانل بيقصر عليها بدل ما يفضل فاضي.\n- السكرول بيقف على حدود الكروت، فمفيش كارت مقطوع نصّه.\n- قايمة الطلبات بتقول حالة كل طلب: «مستني» أو «بيتحضر · 40 ثانية» أو «جاهز للتقديم».",
  "notes_en": "0.10.2\n- The shop now has name search and filters: All, Affordable and Unlocked. Search ignores Arabic diacritics and hamza forms, and your filter stays with you when you switch tabs."
 }
