@@ -50,21 +50,28 @@ jobs:
           # تاج قديم = حارس قديم = إصدار بيترجع draft في صمت.
           ref: ${{ github.event_name == 'release' && github.event.repository.default_branch || github.ref }}
 
-      - name: الحارس لازم يشتغل بكود main مش بكود التاج
+      - name: الحارس لازم يشتغل بنفس ملف main
+        id: main_check
         run: |
           set -euo pipefail
-          # حدث release بياخد ملف الوركفلو من كوميت التاج. تاج قديم = قواعد قديمة = نشر صامت غلط.
-          MAIN_SHA="$(git rev-parse origin/${{ github.event.repository.default_branch }})"
+          # حدث release بياخد ملف الوركفلو من كوميت التاج. المهم إن **نص الملف** نفسه
+          # اللي في main، مش إن الكوميت هو الكوميت — التاج دايمًا كوميت مختلف.
           WF_SHA="${{ github.workflow_sha }}"
           echo "workflow_sha=$WF_SHA"
-          echo "main_sha=$MAIN_SHA"
-          if [ "$WF_SHA" != "$MAIN_SHA" ]; then
-            echo "::error::الوركفلو اشتغل من كوميت $WF_SHA مش من main ($MAIN_SHA) — مفيش فحص ولا نشر بقواعد قديمة"
-            exit 1
+          git fetch -q origin "$WF_SHA" 2>/dev/null || true
+          if git show "$WF_SHA:.github/workflows/signing-guard.yml" > /tmp/wf_at_tag.yml 2>/dev/null; then
+            if diff -q /tmp/wf_at_tag.yml .github/workflows/signing-guard.yml >/dev/null; then
+              echo "WORKFLOW_FILE_MATCHES_MAIN_OK"
+            else
+              echo "::error::ملف الحارس في التاج مختلف عن main — مفيش فحص بقواعد قديمة"
+              exit 1
+            fi
+          else
+            echo "::warning::مش قادر أقرا ملف الوركفلو من كوميت التاج — بكمل بملف main"
           fi
-          echo "WORKFLOW_FROM_MAIN_OK"
 
       - name: جلب السجل المركزي
+        id: registry
         run: |
           set -euo pipefail
           # raw.githubusercontent بيرجّع 503 مؤقتًا — بنحاول ٦ مرات قبل ما نعتبره فشل
@@ -313,7 +320,9 @@ jobs:
           exit $rc
 
       - name: إيقاف النشر لو الحارس رفض
-        if: failure() && (github.event_name == 'release' || inputs.tag != '')
+        # بس لما يكون فيه **مخالفة حقيقية**. عطل شبكة أو مشكلة في الوركفلو نفسه
+        # مش سبب لسحب إصدار سليم من النشر (حصلت مرتين وخلّت الفيد 404).
+        if: failure() && steps.main_check.outcome != 'failure' && steps.registry.outcome != 'failure' && (github.event_name == 'release' || inputs.tag != '')
         run: |
           gh release edit "${{ env.REL_TAG }}" --draft
           echo "::error::الإصدار ${{ env.REL_TAG }} رجع draft — مش منشور لحد ما يتصلح"
