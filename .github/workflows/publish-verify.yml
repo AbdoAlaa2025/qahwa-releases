@@ -1,0 +1,79 @@
+name: publish-verify
+
+# بوابة بعد النشر: مفيش نشر صامت. أي حاجة مش متحققة = فشل أحمر بصوت عالي.
+# بتتنادى من سكربت النشر بعد ما الفيد يتحدّث، أو يدوي بالتاج.
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "التاج اللي يتفحص (مثال v0.10.17-vc77)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      TAG: ${{ inputs.tag }}
+    steps:
+      - name: بوابة النشر — كل بند لازم يتحقق
+        run: |
+          set -uo pipefail
+          FAIL=0
+          bad() { echo "::error::$1"; FAIL=1; }
+
+          echo "== 1) الإصدار مش draft"
+          DRAFT="$(gh release view "$TAG" --repo "$REPO" --json isDraft --jq '.isDraft' || echo unknown)"
+          echo "isDraft=$DRAFT"
+          [ "$DRAFT" = "false" ] || bad "الإصدار $TAG لسه draft (أو مش موجود)"
+
+          echo "== 2) بصمة الإصدار من test-proof.json"
+          mkdir -p /tmp/pv
+          gh release download "$TAG" --repo "$REPO" -p test-proof.json -D /tmp/pv --clobber || bad "مفيش test-proof.json في $TAG"
+          SHA="$(jq -r '.apk_sha256 // empty' /tmp/pv/test-proof.json 2>/dev/null)"
+          SIZE="$(jq -r '.apk_size // empty' /tmp/pv/test-proof.json 2>/dev/null)"
+          NAME="$(jq -r '.apk // empty' /tmp/pv/test-proof.json 2>/dev/null)"
+          echo "sha=$SHA size=$SIZE apk=$NAME"
+          [ -n "$SHA" ] || bad "test-proof.json مفيهوش apk_sha256"
+          [ -n "$NAME" ] || bad "test-proof.json مفيهوش apk"
+
+          echo "== 3) تحميل مجهول بدون توكن"
+          URL="https://github.com/$REPO/releases/download/$TAG/$NAME"
+          CODE="$(curl -sL -o /tmp/pv/apk -w '%{http_code}' "$URL" || echo 000)"
+          echo "anonymous_download=$CODE url=$URL"
+          [ "$CODE" = "200" ] || bad "التحميل المجهول رجّع $CODE"
+          if [ -f /tmp/pv/apk ]; then
+            DSHA="$(sha256sum /tmp/pv/apk | cut -d' ' -f1)"
+            DSIZE="$(stat -c%s /tmp/pv/apk)"
+            echo "downloaded sha=$DSHA size=$DSIZE"
+            [ "$DSHA" = "$SHA" ] || bad "sha المنزّل $DSHA مش $SHA"
+            [ "$DSIZE" = "$SIZE" ] || bad "حجم المنزّل $DSIZE مش $SIZE"
+          fi
+
+          echo "== 4) الفيد (update_manifest.json)"
+          FEED="https://raw.githubusercontent.com/$REPO/main/update_manifest.json"
+          FCODE="$(curl -sL -o /tmp/pv/feed.json -w '%{http_code}' "$FEED" || echo 000)"
+          echo "feed_http=$FCODE"
+          [ "$FCODE" = "200" ] || bad "الفيد رجّع $FCODE"
+          FSHA="$(jq -r '.sha256 // empty' /tmp/pv/feed.json 2>/dev/null)"
+          FVC="$(jq -r '.version_code // empty' /tmp/pv/feed.json 2>/dev/null)"
+          FURL="$(jq -r '.apk_url // empty' /tmp/pv/feed.json 2>/dev/null)"
+          echo "feed sha=$FSHA vc=$FVC url=$FURL"
+          [ "$FSHA" = "$SHA" ] || bad "sha الفيد $FSHA مش $SHA"
+          echo "$FURL" | grep -q "$TAG" || bad "الفيد مش بيشاور على $TAG"
+
+          echo "== 5) لينك الفيد نفسه بينزل"
+          LCODE="$(curl -sL -o /dev/null -w '%{http_code}' "$FURL" || echo 000)"
+          echo "feed_link_http=$LCODE"
+          [ "$LCODE" = "200" ] || bad "لينك الفيد $FURL رجّع $LCODE"
+
+          if [ "$FAIL" != "0" ]; then
+            echo "::error::PUBLISH_VERIFY_FAILED — النشر مش مكتمل، شوف البنود فوق"
+            exit 1
+          fi
+          echo "PUBLISH_VERIFY_OK $TAG sha=$SHA vc=$FVC"

@@ -50,6 +50,20 @@ jobs:
           # تاج قديم = حارس قديم = إصدار بيترجع draft في صمت.
           ref: ${{ github.event_name == 'release' && github.event.repository.default_branch || github.ref }}
 
+      - name: الحارس لازم يشتغل بكود main مش بكود التاج
+        run: |
+          set -euo pipefail
+          # حدث release بياخد ملف الوركفلو من كوميت التاج. تاج قديم = قواعد قديمة = نشر صامت غلط.
+          MAIN_SHA="$(git rev-parse origin/${{ github.event.repository.default_branch }})"
+          WF_SHA="${{ github.workflow_sha }}"
+          echo "workflow_sha=$WF_SHA"
+          echo "main_sha=$MAIN_SHA"
+          if [ "$WF_SHA" != "$MAIN_SHA" ]; then
+            echo "::error::الوركفلو اشتغل من كوميت $WF_SHA مش من main ($MAIN_SHA) — مفيش فحص ولا نشر بقواعد قديمة"
+            exit 1
+          fi
+          echo "WORKFLOW_FROM_MAIN_OK"
+
       - name: جلب السجل المركزي
         run: |
           set -euo pipefail
@@ -303,3 +317,30 @@ jobs:
         run: |
           gh release edit "${{ env.REL_TAG }}" --draft
           echo "::error::الإصدار ${{ env.REL_TAG }} رجع draft — مش منشور لحد ما يتصلح"
+          # الفيد كان بيشاور على إصدار مش موجود (404). بنرجّعه لآخر نسخة سليمة ونتأكد.
+          git config user.name "signing-guard"
+          git config user.email "guard@local"
+          PREV_COMMIT="$(git log --format=%H -n 1 -- update_manifest.json || true)"
+          if [ -n "$PREV_COMMIT" ]; then
+            for attempt in 1 2 3; do
+              git fetch -q origin "${{ github.event.repository.default_branch }}"
+              git reset -q --hard "origin/${{ github.event.repository.default_branch }}"
+              git checkout -q "$PREV_COMMIT" -- update_manifest.json
+              if git diff --quiet -- update_manifest.json; then break; fi
+              git commit -q -m "feed: roll back off ${{ env.REL_TAG }} (guard rejected it)"
+              if git push -q origin "HEAD:${{ github.event.repository.default_branch }}"; then break; fi
+              echo "feed rollback push attempt $attempt failed — retrying"
+              sleep $((attempt * 5))
+            done
+            sleep 5
+            FEED="https://raw.githubusercontent.com/${{ github.repository }}/main/update_manifest.json"
+            for attempt in 1 2 3; do
+              BODY="$(curl -fsSL --retry 3 --max-time 20 "$FEED" || true)"
+              if [ -n "$BODY" ] && ! echo "$BODY" | grep -q "${{ env.REL_TAG }}"; then
+                echo "FEED_ROLLED_BACK off ${{ env.REL_TAG }}"
+                break
+              fi
+              echo "feed still points at ${{ env.REL_TAG }} — retry $attempt"
+              sleep 5
+            done
+          fi
