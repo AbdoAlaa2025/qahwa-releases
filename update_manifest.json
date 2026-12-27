@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 74,
- "version_name": "0.10.14",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.14-vc74/qahwa-0.10.14.apk",
- "sha256": "50aa5e6f23da117097cc54e5bcc60dc74972a38236bbb5a69d91264e452aafb8",
+ "version_code": 75,
+ "version_name": "0.10.15",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.15-vc75/qahwa-0.10.15.apk",
+ "sha256": "eea93c8ed5ebfc5f8721dc67944f98741f46b7d79f093fc9036b4fc4112181f0",
  "size": 49743583,
- "notes_ar": "0.10.14\n- قايمة الطلبات بقت تقول حالة كل طلب: «مستني» أو «بيتحضر · 40 ثانية» أو «جاهز للتقديم».\n- الحالة بتتحدّث لوحدها وانت فاتح القايمة، مش محتاج تقفلها وتفتحها.\n- علامة النسبة بقت بعد الرقم على طول: 8% و11% و100% بنفس الشكل.\n- الزرار المقفول بقى يتقري بوضوح بدل ما يبقى رمادي على رمادي.",
+ "notes_ar": "0.10.15\n- البانل بقى فيه فراغ واضح تحت، وحرفه السفلي باين مهما كان طول القايمة.\n- زرار «سلّم» بيبقى أخضر لما الطلب جاهز، ورمادي باهت وانت لسه بتستنى الأطباق.\n- زرار «اشتري» في السوق أخضر هو كمان لما تقدر تشتري.\n- النسبة بعد الرقم على طول: 8% و11% و100%.",
  "notes_en": "0.10.2\n- The shop now has name search and filters: All, Affordable and Unlocked. Search ignores Arabic diacritics and hamza forms, and your filter stays with you when you switch tabs."
 }
