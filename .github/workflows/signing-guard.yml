@@ -160,6 +160,20 @@ jobs:
           fi
           echo "— الإثبات شكله سليم؛ الحارس هيتأكد من الـrun من GitHub بنفسه"
 
+      - name: تسخين اللوج العام (٣ محاولات قبل ما الحارس يحكم)
+        if: (github.event_name == 'release' && github.event.action == 'published') || inputs.tag != ''
+        run: |
+          set -uo pipefail
+          URL=$(jq -r '.log_url // .tests_log // empty' /tmp/proof/test-proof.json 2>/dev/null || true)
+          if [ -z "${URL:-}" ]; then echo "مفيش log_url — الحارس هو اللي يقرر"; exit 0; fi
+          for i in 1 2 3; do
+            CODE=$(curl -s -o /dev/null -w "%{http_code}" -L --max-time 20 "$URL" || true)
+            echo "log warm try $i -> $CODE"
+            if [ "$CODE" = "200" ]; then exit 0; fi
+            sleep 10
+          done
+          echo "::warning::اللوج لسه مش بيرجّع 200 بعد ٣ محاولات — الحارس هو اللي هيقرر"
+
       - name: فحص أصول الإصدار
         if: github.event_name == 'release' || inputs.tag != ''
         env:
