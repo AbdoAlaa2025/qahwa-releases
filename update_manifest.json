@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 73,
- "version_name": "0.10.13",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.13-vc73/qahwa-0.10.13.apk",
- "sha256": "53e45fbd6a4f652ee04203489118c6b1f96cd9f5c8620d8b242a19d345d72e70",
- "size": 49739487,
- "notes_ar": "0.10.13\n- السوق بقى فيه عمود سكرول واضح على جنب القايمة، تعرف منه إن فيه أثاث تاني تحت.\n- لو القايمة قصيرة ومفيش حاجة تحت، العمود بيختفي خالص.\n- عنوان «جاهز للتقديم» جوّه صينية الأطباق من فوق، ومش متغطي.\n- آخر كارت في السوق بيبان كامل لما تنزل لآخره.",
+ "version_code": 74,
+ "version_name": "0.10.14",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.14-vc74/qahwa-0.10.14.apk",
+ "sha256": "50aa5e6f23da117097cc54e5bcc60dc74972a38236bbb5a69d91264e452aafb8",
+ "size": 49743583,
+ "notes_ar": "0.10.14\n- قايمة الطلبات بقت تقول حالة كل طلب: «مستني» أو «بيتحضر · 40 ثانية» أو «جاهز للتقديم».\n- الحالة بتتحدّث لوحدها وانت فاتح القايمة، مش محتاج تقفلها وتفتحها.\n- علامة النسبة بقت بعد الرقم على طول: 8% و11% و100% بنفس الشكل.\n- الزرار المقفول بقى يتقري بوضوح بدل ما يبقى رمادي على رمادي.",
  "notes_en": "0.10.2\n- The shop now has name search and filters: All, Affordable and Unlocked. Search ignores Arabic diacritics and hamza forms, and your filter stays with you when you switch tabs."
 }
