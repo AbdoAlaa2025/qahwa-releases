@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 86,
- "version_name": "0.10.26",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.26-vc86/qahwa-0.10.26.apk",
- "sha256": "6b5ddc7264a4bee8fc0890a698c96859ee69fa324126e2682b4afb9c70eaf2f8",
+ "version_code": 87,
+ "version_name": "0.10.27",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.27-vc87/qahwa-0.10.27.apk",
+ "sha256": "7234027386076370cb07b0f9c2f48ec351bc853ddab3af894beb3fa1f59a3449",
  "size": 49751775,
- "notes_ar": "0.10.26\n- نافذة التحديث بقت على قد محتواها في كل الحالات، حتى لما «الجديد في التحديث» سطر طويل — مفيش فراغ فاضي تحته.",
- "notes_en": "0.10.26\n- The update window now fits its content in every case, including when the release notes are one long line."
+ "notes_ar": "0.10.27\n- كارت «تحديث كبير» بقى تحت «الجديد في التحديث» بدل ما يغطيه — بتشوف هو بيحدّث لإيه وإنت بتقرر تنزّل 47 ميجا من بياناتك.\n- اسم التطبيق في نافذة التثبيت بقى «قهوة المصريين» بدل اسم داخلي إنجليزي.",
+ "notes_en": "0.10.27\n- The large-update card now sits below \"What's new\" instead of covering it.\n- The installer dialog shows the app name instead of an internal class name."
 }
