@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 85,
- "version_name": "0.10.25",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.25-vc85/qahwa-0.10.25.apk",
- "sha256": "fd5c9e3ed421554bc358f11fa6766882f150b26f6b95f95180f8823f5b74998a",
+ "version_code": 86,
+ "version_name": "0.10.26",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.26-vc86/qahwa-0.10.26.apk",
+ "sha256": "6b5ddc7264a4bee8fc0890a698c96859ee69fa324126e2682b4afb9c70eaf2f8",
  "size": 49751775,
- "notes_ar": "0.10.25\n- نافذة التحديث بقت على قد المحتوى: مفيش فراغ كبير فاضي تحت «الجديد في التحديث».",
- "notes_en": "0.10.25\n- The update window now fits its content: no big empty space under the release notes."
+ "notes_ar": "0.10.26\n- نافذة التحديث بقت على قد محتواها في كل الحالات، حتى لما «الجديد في التحديث» سطر طويل — مفيش فراغ فاضي تحته.",
+ "notes_en": "0.10.26\n- The update window now fits its content in every case, including when the release notes are one long line."
 }
