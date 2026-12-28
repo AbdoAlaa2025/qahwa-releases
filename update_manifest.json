@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 78,
- "version_name": "0.10.18",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.18-vc78/qahwa-0.10.18.apk",
- "sha256": "d9514ea47882e604741cef63c3449413d6cd45fa7c314a952ad6ff52a831989f",
- "size": 49743583,
- "notes_ar": "0.10.18\n- التحديث بقى يقول بالظبط لما الملف يتحقق: «package verified» في السجل، ولو البصمة غلط بيترفض والملف بيتمسح فورًا.\n- لو التنزيل اتقطع أو البصمة مش مطابقة، التطبيق بيكمّل عادي ومش بيقفل.\n- اختبار جديد بيتأكد إن الملف السليم بيتحفظ، والملف الغلط بيتمسح.",
+ "version_code": 79,
+ "version_name": "0.10.19",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.19-vc79/qahwa-0.10.19.apk",
+ "sha256": "b174f4cc87290af5bde24171314126efeddedd149ce57a066edb71ab35bb9c32",
+ "size": 49747679,
+ "notes_ar": "0.10.19\n- التحديث بقى بيطبع في السجل: بداية التنزيل، ونسبة كل 25%، وتحقق الملف.\n- لو البصمة غلط الملف بيترفض ويتمسح فورًا والتطبيق بيكمّل عادي.\n- نافذة التحديث بتأكد التنزيل قبل ما يبدأ لو النت مش واي فاي.",
  "notes_en": "0.10.2\n- The shop now has name search and filters: All, Affordable and Unlocked. Search ignores Arabic diacritics and hamza forms, and your filter stays with you when you switch tabs."
 }
