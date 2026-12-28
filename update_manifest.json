@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 84,
- "version_name": "0.10.24",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.24-vc84/qahwa-0.10.24.apk",
- "sha256": "997c58aa0c24bd3b4ea886497337ed774b21130f24f9ff258dc8e4730addb846",
+ "version_code": 85,
+ "version_name": "0.10.25",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.25-vc85/qahwa-0.10.25.apk",
+ "sha256": "fd5c9e3ed421554bc358f11fa6766882f150b26f6b95f95180f8823f5b74998a",
  "size": 49751775,
- "notes_ar": "0.10.24\n- لما التنزيل يخلص، الشاشة بقت تقول «بيتثبت…» بدل «ينزل التحديث 100%».\n- زرار «حدّث الآن» بيتقفل طول التثبيت، وبيرجع يشتغل لو التثبيت مفتحش.\n- قبل ما تدوس «حدّث الآن» بقى فيه سطر بيقولك: هيظهرلك تأكيد من أندرويد، وافق عليه.",
- "notes_en": "0.10.24\n- When the download finishes the screen says \"Installing…\" instead of \"downloading 100%\".\n- The update button stays disabled during the install and comes back if it does not open.\n- Before you tap update, a line tells you Android will ask for confirmation."
+ "notes_ar": "0.10.25\n- نافذة التحديث بقت على قد المحتوى: مفيش فراغ كبير فاضي تحت «الجديد في التحديث».",
+ "notes_en": "0.10.25\n- The update window now fits its content: no big empty space under the release notes."
 }
