@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 83,
- "version_name": "0.10.23",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.23-vc83/qahwa-0.10.23.apk",
- "sha256": "2fdcee4c21c209ba87e88faabe404596dd6a363831296d1ea29a272c8e6cb424",
+ "version_code": 84,
+ "version_name": "0.10.24",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.24-vc84/qahwa-0.10.24.apk",
+ "sha256": "997c58aa0c24bd3b4ea886497337ed774b21130f24f9ff258dc8e4730addb846",
  "size": 49751775,
- "notes_ar": "0.10.23\n- شريط التنزيل بقى بيتملي من اليمين شريّة شريّة مع النسبة، مش بيبان مليان من أول لحظة.\n- النسبة مكتوبة جنب الشريط (مثال: بينزل التحديث 42%).\n- شريط التنزيل بيظهر بس لما التنزيل يبدأ، مش مربع فاضي من الأول.",
- "notes_en": "0.10.23\n- The download bar now fills from the right step by step with the percentage, instead of looking full from the start.\n- The percentage is written next to the bar (e.g. downloading 42%).\n- The download bar only shows once the download starts, not as an empty box."
+ "notes_ar": "0.10.24\n- لما التنزيل يخلص، الشاشة بقت تقول «بيتثبت…» بدل «ينزل التحديث 100%».\n- زرار «حدّث الآن» بيتقفل طول التثبيت، وبيرجع يشتغل لو التثبيت مفتحش.\n- قبل ما تدوس «حدّث الآن» بقى فيه سطر بيقولك: هيظهرلك تأكيد من أندرويد، وافق عليه.",
+ "notes_en": "0.10.24\n- When the download finishes the screen says \"Installing…\" instead of \"downloading 100%\".\n- The update button stays disabled during the install and comes back if it does not open.\n- Before you tap update, a line tells you Android will ask for confirmation."
 }
