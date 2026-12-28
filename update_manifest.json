@@ -1,10 +1,10 @@
 {
  "app": "com.aladdinadv.qahwetmasryeen",
- "version_code": 81,
- "version_name": "0.10.21",
- "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.21-vc81/qahwa-0.10.21.apk",
- "sha256": "37bce2fa1f7b12aada9ec8d173e79b42a3da23f12b690c377e78cd3c8001efa2",
+ "version_code": 82,
+ "version_name": "0.10.22",
+ "apk_url": "https://github.com/AbdoAlaa2025/qahwa-releases/releases/download/v0.10.22-vc82/qahwa-0.10.22.apk",
+ "sha256": "1f294403b44e672779382f1ca75b93d655f52ce831614bcb6de06f7b6f8d9422",
  "size": 49747679,
- "notes_ar": "0.10.21\n- تأكيد التنزيل بقى جوّه نافذة التحديث: بتشوف حجم التحديث والجديد فيه قبل ما تقرر تنزّل.\n- لو التنزيل مابدأش، اللعبة بتقولك وتسيبلَك تجرّب تاني بدل ما تفضل مستنية.\n- زرار إغلاق النوافذ بقى مكتوب عليه «إغلاق».\n- تظبيطات صغيرة في القراءة: المسافات والمحاذاة في شاشة التحديث بقت مظبوطة مع بعضها.",
- "notes_en": "0.10.21\n- The download confirmation now sits inside the update window, with the size and what changed before you decide.\n- If a download cannot start, the game tells you and lets you retry instead of waiting forever.\n- Window close button is labelled \"إغلاق\".\n- Small reading fixes: spacing and alignment in the update screen now match."
+ "notes_ar": "0.10.22\n- اللعبة بقت تطلب صلاحية التثبيت الأول (مرة واحدة بس)، وتكمّل التنزيل لوحدها لما ترجع من الإعدادات.\n- لو التثبيت مفتحش، الرسالة بتقول السبب الحقيقي: صلاحية مقفولة ولا الملف مش موجود.\n- شريط التنزيل بقى بيبان بيتحرك فعلاً، والنسبة مكتوبة جنبه (مثال: بينزل التحديث 42%).\n- نافذة التحديث بقت مرتّبة: سؤال التنزيل تحت حجم التحديث على طول، والجديد في التحديث بيرجع مكانه لما تختار.",
+ "notes_en": "0.10.22\n- The game asks for the install permission first (one time only), and carries on by itself when you come back from settings.\n- If the installer does not open, the message says the real reason: permission off, or the file is gone.\n- The download bar now visibly moves, with the percentage next to it (e.g. downloading 42%).\n- The update window is tidier: the download question sits under the update size, and the release notes return once you choose."
 }
